@@ -1,7 +1,800 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.ico"><title>WCM MNM URBAN MN | PORTAL 01 v2.9</title><script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script><style>:root{font:14px Segoe UI,Arial,sans-serif;color:#392c2d;background:#faf8f6}*{box-sizing:border-box}body{margin:0}aside{width:240px;position:fixed;inset:0 auto 0 0;background:white;border-right:1px solid #eee0dd;padding:20px 12px;display:flex;flex-direction:column}.brand{font-weight:800;color:#b91c24;font-size:17px;margin-bottom:25px}.brand small{display:block;font-size:12px;margin-top:8px}.group{color:#b91c24;font-size:11px;letter-spacing:1px;font-weight:800;margin:20px 8px 8px}nav button,nav a{display:block;width:100%;padding:13px;text-align:left;border:0;background:none;border-radius:8px;color:#563c3d;font-weight:700;cursor:pointer;text-decoration:none}nav button.active{background:#fff0ed;color:#b91c24}aside footer{margin-top:auto;font-size:12px;line-height:2}.version{background:#b91c24;color:white;border-radius:5px;padding:3px 9px}main{margin-left:240px}.top{background:white;border-bottom:1px solid #eee0dd;padding:16px 23px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.content{max-width:1450px;margin:auto;padding:22px}.card{background:white;border:1px solid #ebdfdc;border-radius:12px;padding:20px;margin-bottom:20px}.card h2{font-size:19px;color:#a81721;margin:0 0 15px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.top>.row{gap:14px}.top>.row select{min-width:215px;max-width:100%}.top>.row .btn{min-height:43px}.top #online{min-width:130px}.card>label{margin:0 0 16px}.card>label+label{margin-top:16px}.card>label input,.card>label select{margin-top:9px}.card>button{margin-top:12px}.card>button+.action-msg,.card>button+div{margin-top:14px}.card hr{margin:24px 0;border:0;border-top:1px solid #eee0dd}.card h2+label{margin-top:17px}.card .row+div[id$="Feedback"]{margin-top:14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.btn{background:#fff0ed;color:#a81721;border:0;border-radius:8px;padding:11px 15px;font-weight:700;cursor:pointer}.btn.primary{background:#a81721;color:white}input,select,textarea{border:1px solid #dacac7;border-radius:8px;padding:10px;width:100%;font:inherit}label{display:block;font-weight:650;font-size:12px;color:#694f50}label input,label select,label textarea{margin-top:7px}textarea{min-height:85px}.muted{color:#7d6b6b;font-size:12px;line-height:1.6}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi{background:#fff4f1;border-radius:8px;padding:17px}.kpi strong{display:block;color:#b91c24;font-size:27px;margin-top:7px}.scroll{overflow:auto;max-height:380px}table{border-collapse:collapse;width:100%;min-width:760px}td,th{padding:11px;text-align:left;border-bottom:1px solid #eee5e3;font-size:12px}th{background:#fff6f4}.action-msg{padding:12px 14px;background:#eaf7ee;color:#176043;border-left:4px solid #1a8b57;border-radius:7px;margin:12px 0}.action-msg.bad{background:#fff1e9;color:#a33d28;border-left-color:#bd342d}.notice{background:#fff4f1;padding:12px;border-radius:7px;margin:12px 0}.staff{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.staff label{display:flex;flex-direction:column;justify-content:flex-end;min-height:72px}.staff input{margin-top:auto}.required:after{content:' *';color:#c72532}.invalid{border:2px solid #c72532!important}.seven{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.seven input{text-align:center}.plan{padding:18px 0;border-top:1px solid #eee}.plan h3{color:#b91c24}.bar{height:10px;background:#f0e8e6;border-radius:8px;margin-top:5px}.fill{height:100%;background:#d8292f;border-radius:8px}.item{border-bottom:1px solid #eee;padding:10px 0}.panel{height:340px;display:flex;flex-direction:column;overflow:hidden}.panel .scroll{flex:1;min-height:0}.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal div{text-align:center;background:#fff1ee;padding:9px 3px;border-radius:7px}.cal strong{display:block;font-size:20px;color:#b91c24}dialog{border:0;border-radius:13px;padding:25px;max-width:400px;width:90%;box-shadow:0 20px 60px #0004}dialog::backdrop{background:#0008}[hidden]{display:none!important}@media(max-width:950px){.twocol{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:750px){aside{position:static;width:auto}nav{display:flex;flex-wrap:wrap;gap:5px}.group{width:100%}nav button,nav a{width:auto;min-height:44px;padding:11px}aside footer{display:none}main{margin:0}.top{padding:12px}.content{padding:12px}.grid{grid-template-columns:1fr}.staff{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.seven{overflow-x:auto;grid-template-columns:repeat(7,minmax(85px,1fr))}.top select{max-width:100%}}</style></head><body><aside><div class="brand">WCM MNM URBAN MN<small>PORTAL 01</small></div><nav><div class="group">WEEKLY ACTION PLAN</div><button data-page="store">01 · CH cập nhật</button><button data-page="manager">02 · QLKV cập nhật</button><button data-page="dashboard" class="active">03 · Dashboard</button><button data-page="import">04 · Cấu hình</button><div class="group">CHỨC NĂNG KHÁC</div><a href="https://ubmntatnien26.vynn-work.workers.dev" target="_blank" rel="noopener noreferrer">✦ YEP 2026 ↗</a></nav><footer>Ngọc Vỹ - Team HTTM Urban MN<br>Project: PORTAL 01 • <b class="version">v2.9</b></footer></aside><main><div class="top"><b id="title">Dashboard</b><div class="row"><select id="week" style="width:auto"></select><span id="online" class="muted">Đang kết nối...</span><button id="refresh" class="btn">↻ Làm mới</button><button id="export" class="btn primary">⇩ Excel</button></div></div><div class="content"><section id="dashboard"><div class="card"><h2>Tổng quan tuần</h2><p id="weekInfo" class="muted"></p><div class="kpis" id="kpis"></div></div><div class="grid card"><label>GĐV<select id="gdvFilter"></select></label><label>QLKV<select id="qlkvFilter"></select></label><label>Trạng thái<select id="statusFilter"><option value="">Tất cả</option><option value="submitted">Đã nộp</option><option value="pending">Chưa nộp</option></select></label></div><div class="twocol"><div class="card panel"><h2>Doanh thu theo GĐV · W LY / Dự kiến</h2><div class="scroll" id="revenueChart"></div></div><div class="card panel"><h2>Hành động đóng GAP</h2><div class="scroll" id="gapList"></div></div><div class="card panel"><h2>Chênh lệch FTE</h2><div class="scroll" id="fteChart"></div></div><div class="card panel"><h2>Khoảng trống CHT</h2><div class="scroll" id="chtList"></div></div><div class="card panel"><h2>Ma trận BASIC</h2><div id="basicSummary" class="row"></div><p class="muted">CH cần fix</p><div class="scroll" id="basicFixList"></div></div><div class="card panel"><h2>Lịch hoạt náo T2–CN</h2><div class="cal" id="eventCalendar"></div><p class="muted">Danh sách chi tiết</p><div class="scroll" id="eventList"></div></div><div class="card panel"><h2>KHTT & Google Maps</h2><div class="scroll" id="comms"></div></div><div class="card panel"><h2>Đối thủ dưới 500m</h2><div class="scroll" id="competition"></div></div></div><div class="card"><div class="row" style="justify-content:space-between;margin-bottom:18px"><h2>Danh sách CH</h2><input id="filter" placeholder="Tìm mã CH, tên CH, QLKV" style="max-width:310px"></div><div class="scroll"><table><thead><tr><th>Mã CH</th><th>Tên CH</th><th>QLKV</th><th>KHTT</th><th>FTE</th><th>CHT</th><th>BASIC</th><th>Trạng thái</th></tr></thead><tbody id="overview"></tbody></table></div></div></section><section id="store" hidden><div class="card"><h2>Tra cứu cửa hàng</h2><div class="row"><input id="storeCode" placeholder="Mã CH" style="max-width:240px"><button id="findStore" class="btn primary">Tra cứu</button></div><p id="storeIdentity" class="muted"></p></div><div id="storeForm" hidden><div class="card"><h2>I. Truyền thông</h2><div class="grid"><label class="required">Link group KHTT<input id="group" data-required></label><label class="required">Thành viên KHTT<input id="members" type="number" min="0" data-required></label><label>Nhóm<input id="band" readonly></label><label class="required">Google Maps<input id="maps" data-required></label><label class="required">Lượt đánh giá<input id="reviews" type="number" min="0" data-required></label></div></div><div class="card"><h2>II. Nhân sự</h2><p id="staffStandard" class="muted"></p><div class="staff"><label class="required">CHT<input id="cht" type="number" min="0" data-required></label><label class="required">CHP/CHP TS<input id="chp" type="number" min="0" data-required></label><label class="required">NVBH C1/C2<input id="nv" type="number" min="0" data-required></label><label class="required">NVBH C3<input id="pt" type="number" min="0" data-required></label></div><p id="fteInfo" class="notice"></p></div><div class="card"><div class="row" style="justify-content:space-between"><h2>III. Đối thủ</h2><button id="addComp" class="btn">+ Bổ sung</button></div><div id="compEditor" hidden class="notice"><div class="grid"><label>Loại<select id="ceType"><option>Kingfood</option><option>Bách hóa xanh</option><option>Khác</option></select></label><label>Tên<input id="ceName"></label><label>Tọa độ<input id="ceCoord"></label><label>Link Maps<input id="ceMap"></label><label>Ngày xuất hiện (dd/mm/yyyy)<input id="ceDate"></label><label>Khoảng cách (m)<input id="ceDistance" type="number" min="0"></label><label>Trạng thái<select id="ceStatus"><option>Đang hoạt động</option><option>Đóng cửa</option></select></label></div><p class="row"><button id="ceCancel" class="btn">Hủy</button><button id="ceSave" class="btn primary">Lưu đối thủ</button></p></div><div class="scroll"><table><thead><tr><th>Loại</th><th>Tên</th><th>Tọa độ</th><th>Google Maps</th><th>Ngày</th><th>Khoảng cách</th><th>Trạng thái</th><th></th></tr></thead><tbody id="compRows"></tbody></table></div><div id="compFeedback"></div></div><div class="card"><div class="row"><button id="storeDraft" class="btn">Lưu nháp</button><button id="storeSubmit" class="btn primary">CH nộp cập nhật</button></div><div id="storeFeedback"></div></div></div></section><section id="manager" hidden><div class="card"><h2>Tra cứu QLKV</h2><div class="row"><input id="managerCode" placeholder="MNV QLKV" style="max-width:230px"><button id="findManager" class="btn primary">Tra cứu</button></div><p id="managerIdentity" class="muted"></p></div><div id="managerForm" hidden><div class="card"><h2>I. Kế hoạch tuần sau</h2><p id="planLabel" class="notice"></p><div class="grid"><label>Doanh thu W LY<input id="ly" readonly></label><label>SO/SLL dự kiến<input id="so" inputmode="numeric" class="money"></label><label>Bán lẻ dự kiến<input id="retail" inputmode="numeric" class="money"></label></div><p><label>Hành động đóng GAP<textarea id="gapAction"></textarea></label></p><h3>Lịch làm việc T2–CN</h3><div id="shifts" class="seven"></div></div><div class="card"><h2>II. Kế hoạch CH</h2><div id="plans"></div></div><div class="card"><div class="row"><button id="managerDraft" class="btn">Lưu nháp</button><button id="managerSubmit" class="btn primary">QLKV nộp kế hoạch</button></div><div id="managerFeedback"></div></div></div></section><section id="import" hidden><div class="twocol"><div class="card"><h2>Import master Excel</h2><p id="importPeriod" class="notice"></p><label>Chế độ<select id="importMode"><option value="weekly">Cập nhật W LY tuần sau</option><option value="repair">Sửa master / bổ sung đối thủ</option><option value="initial">Khởi tạo master lần đầu</option></select></label><p><input id="masterFile" type="file" accept=".xlsx,.xls"></p><div class="row"><button id="importBtn" class="btn primary">Nạp master</button><button id="downloadMaster" class="btn">Tải master</button></div><div id="importFeedback"></div><div id="sheetSummary" class="muted"></div></div><div class="card"><h2>Cài đặt hạn cập nhật</h2><label>Ngày (dd/mm/yyyy)<input id="deadlineDate"></label><label>Giờ<input id="deadlineTime" type="time"></label><button id="saveDeadline" class="btn primary">Lưu deadline</button><div id="deadlineFeedback"></div><p id="deadlineStatus" class="muted"></p><hr><h2>Xuất Excel</h2><button id="exportReport" class="btn primary">Xuất báo cáo</button></div></div></section></div></main><dialog id="adminModal"><h2>Xác thực ADMIN</h2><label>ADMIN KEY<input id="adminKey" type="password"></label><p id="adminError" class="muted"></p><div class="row"><button id="adminCancel" class="btn">Hủy</button><button id="adminConfirm" class="btn primary">Xác nhận</button></div></dialog><script>
-(()=>{'use strict';const $=id=>document.getElementById(id),API='https://wcm-mnm-urban-portal-api.vynn-work.workers.dev',E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').toLowerCase().replace(/[^a-z0-9]/g,''),get=(r,keys)=>{for(const k of keys){const x=Object.keys(r||{}).find(t=>norm(t)===norm(k));if(x&&r[x]!=null&&r[x]!=='')return r[x]}return ''},num=v=>Number(String(v??'0').replace(/,/g,''))||0,fmt=v=>Math.round(num(v)).toLocaleString('en-US'),iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,add=(s,n)=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return iso(d)},mon=()=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);return iso(d)},show=s=>s?String(s).slice(8,10)+'/'+String(s).slice(5,7)+'/'+String(s).slice(0,4):'',date=s=>{const x=String(s||'');if(/^\d{4}-\d{2}-\d{2}/.test(x))return x.slice(0,10);if(/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(x)){const[d,m,y]=x.split('/');return y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0')}return ''};let data=null,adminKey='',currentStore='',currentManager='',editCompId='',ready=false,nextReady=false;const report=()=>$('week').value,plan=()=>add(report(),7),entry = mon()=()=>mon(),entry = mon()Plan=()=>add(entry = mon()(),7);const feedback=(id,msg,bad=false)=>{$(id).innerHTML='<div class="action-msg '+(bad?'bad':'')+'">'+E(msg)+'</div>'},clear=()=>document.querySelectorAll('[id$="Feedback"]').forEach(x=>x.innerHTML='');async function api(path,method='GET',body=null,admin=false){const r=await fetch(API+path,{method,headers:{'Content-Type':'application/json',...(admin?{'X-Admin-Key':adminKey}:{})},body:body?JSON.stringify(body):undefined,cache:'no-store'}),v=await r.json();if(!r.ok||!v.ok){const e=new Error(v.error||'API lỗi');e.details=v.details;throw e}return v}function nav(p){clear();['dashboard','store','manager','import'].forEach(id=>$(id).hidden=id!==p);document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('title').textContent={dashboard:'Dashboard',store:'CH cập nhật',manager:'QLKV cập nhật',import:'Cấu hình'}[p];if(p==='dashboard')draw();if(p==='import')renderImport()}document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>b.dataset.page==='import'&&!adminKey?$('adminModal').showModal():nav(b.dataset.page));$('adminCancel').onclick=()=>$('adminModal').close();$('adminConfirm').onclick=async()=>{adminKey=$('adminKey').value;try{await api('/api/admin/verify','POST',{},true);$('adminModal').close();nav('import')}catch(e){adminKey='';$('adminError').textContent=e.message}};function options(){const select=$('week'),selected=select.value,cur=entry = mon()(),dates=[];for(let i=-5;i<=0;i++)dates.push(add(cur,7*i));if(nextReady)dates.push(add(cur,7));select.innerHTML=dates.map(d=>`<option value="${d}">${show(d)} – ${show(add(d,6))}</option>`).join('');select.value=dates.includes(selected)?selected:cur}async function sync(w=report()){const v=await api('/api/bootstrap?week='+encodeURIComponent(w));data=v;if(w===entry = mon()()())nextReady=v.ly.some(r=>r.w_ly_revenue!==null&&Number.isFinite(Number(r.w_ly_revenue)));options();ready=true;$('online').textContent='● Hệ thống trực tuyến';draw();return v}async function connect(){try{await api('/api/health');await sync(entry = mon()())}catch(e){ready=false;$('online').textContent='● Mất kết nối: '+e.message}}$('refresh').onclick=()=>sync(report()).catch(e=>{$('online').textContent='● Mất kết nối: '+e.message});$('week').onchange=()=>sync(report()).catch(e=>$('online').textContent=e.message);const stores=()=>data?.stores||[],managers=()=>data?.managers||[],sw=c=>data?.storeWeekly.find(x=>x.store_code===c)||{},mw=id=>data?.managerWeekly.find(x=>x.employee_id===id)||{},sp=c=>data?.storePlans.find(x=>x.store_code===c)||{},cs=c=>data?.competitors.filter(x=>x.store_code===c)||[],managerFor=s=>s.manager_employee_id;function draw(){if(!data)return;const gdv=$('gdvFilter').value,ql=$('qlkvFilter').value,status=$('statusFilter').value,gs=[...new Set(stores().map(s=>s.gdv_name).filter(Boolean))];$('gdvFilter').innerHTML='<option value="">Tất cả GĐV</option>'+gs.map(g=>`<option>${E(g)}</option>`).join('');$('gdvFilter').value=gdv;$('qlkvFilter').innerHTML='<option value="">Tất cả QLKV</option>'+managers().filter(m=>!gdv||m.gdv_name===gdv).map(m=>`<option value="${E(m.employee_id)}">${E(m.full_name)}</option>`).join('');$('qlkvFilter').value=ql;const ss=stores().filter(s=>(!gdv||s.gdv_name===gdv)&&(!ql||managerFor(s)===ql)&&(!status||(status==='submitted'?sw(s.store_code).status==='submitted':sw(s.store_code).status!=='submitted'))),mm=managers().filter(m=>ss.some(s=>managerFor(s)===m.employee_id));$('weekInfo').textContent=`CH: ${show(report())} – ${show(add(report(),6))} · Kế hoạch QLKV: ${show(plan())} – ${show(add(plan(),6))}`;const competitors=ss.flatMap(s=>cs(s.store_code)).filter(c=>c.status!=='Đóng cửa'&&c.distance_m<500);$('kpis').innerHTML=[['Tổng CH',ss.length],['CH đã nộp',ss.filter(s=>sw(s.store_code).status==='submitted').length],['QLKV',mm.length],['Đối thủ <500m',competitors.length]].map(([k,v])=>`<div class="kpi">${k}<strong>${fmt(v)}</strong></div>`).join('');const bar=(label,n,max)=>`<div class="item">${E(label)} <b style="float:right">${fmt(n)}</b><div class="bar"><div class="fill" style="width:${max?100*n/max:0}%"></div></div></div>`;const groups=new Map();for(const m of mm){const g=m.gdv_name||'Khác',v=groups.get(g)||{ly:0,fc:0};v.ly+=num(data.ly.find(x=>x.employee_id===m.employee_id)?.w_ly_revenue);const p=mw(m.employee_id);v.fc+=num(p.so_sll_forecast)+num(p.retail_forecast);groups.set(g,v)}const max=Math.max(1,...[...groups.values()].flatMap(x=>[x.ly,x.fc]));$('revenueChart').innerHTML=[...groups].map(([g,v])=>bar(g+' · W LY',v.ly,max)+bar(g+' · Dự kiến',v.fc,max)).join('');$('gapList').innerHTML=mm.map(m=>`<div class="item"><b>${E(m.full_name)}</b><p>${E(mw(m.employee_id).gap_action||'Chưa cập nhật')}</p></div>`).join('');$('fteChart').innerHTML=ss.filter(s=>sw(s.store_code).cht_count!=null).map(s=>{const x=sw(s.store_code),fte=num(x.cht_count)+num(x.chp_count)+num(x.nvbh_c1_c2_count)+.5*num(x.nvbh_c3_count);return bar(s.store_code+' · Lệch FTE',Math.abs(fte-num(s.staffing_forecast)),10)}).join('');$('chtList').innerHTML=ss.filter(s=>sp(s.store_code).cht_status&&sp(s.store_code).cht_status!=='Có').map(s=>`<div class="item">${E(s.store_code)} · ${E(sp(s.store_code).cht_status)}</div>`).join('');$('basicSummary').innerHTML=['Top','Middle','Flop'].map(g=>`<div class="kpi">${g}<strong>${ss.filter(s=>sp(s.store_code).basic_group===g).length}</strong></div>`).join('');$('basicFixList').innerHTML=ss.filter(s=>sp(s.store_code).basic_status==='Cần fix lại').map(s=>`<div class="item">${E(s.store_code)} · ${show(sp(s.store_code).basic_fix_date)} · ${E(sp(s.store_code).basic_fix_action)}</div>`).join('');const days=Array.from({length:7},(_,i)=>add(plan(),i));$('eventCalendar').innerHTML=days.map((d,i)=>`<div>${['T2','T3','T4','T5','T6','T7','CN'][i]}<br>${show(d).slice(0,5)}<strong>${ss.filter(s=>sp(s.store_code).event_date===d).length}</strong></div>`).join('');$('eventList').innerHTML=ss.filter(s=>sp(s.store_code).event_date&&days.includes(sp(s.store_code).event_date)).map(s=>`<div class="item">${E(s.store_code)} · ${show(sp(s.store_code).event_date)} · ${fmt(sp(s.store_code).event_target_revenue)} VNĐ</div>`).join('');$('comms').innerHTML=bar('KHTT có >=100 thành viên',ss.filter(s=>num(sw(s.store_code).khtt_members??s.khtt_members_initial)>=100).length,ss.length)+bar('Maps >=50 đánh giá',ss.filter(s=>num(sw(s.store_code).google_reviews??s.google_reviews_initial)>=50).length,ss.length);$('competition').innerHTML=['Kingfood','Bách hóa xanh','Khác'].map(t=>bar(t,competitors.filter(c=>c.competitor_type===t).length,competitors.length)).join('')+['<100m','100–<300m','300–<500m'].map((t,i)=>bar(t,competitors.filter(c=>i===0?c.distance_m<100:i===1?c.distance_m>=100&&c.distance_m<300:c.distance_m>=300).length,competitors.length)).join('');const q=$('filter').value.toLowerCase();$('overview').innerHTML=ss.filter(s=>(s.store_code+' '+s.store_name+' '+s.manager_name).toLowerCase().includes(q)).map(s=>{const x=sw(s.store_code),p=sp(s.store_code);return `<tr><td>${E(s.store_code)}</td><td>${E(s.store_name)}</td><td>${E(s.manager_name)}</td><td>${x.khtt_members??'—'}</td><td>${x.fte_actual??'—'}</td><td>${E(p.cht_status||'—')}</td><td>${E(p.basic_group||'—')}</td><td>${x.status==='submitted'?'Đã nộp':'Chưa nộp'}</td></tr>`}).join('')}['gdvFilter','qlkvFilter','statusFilter'].forEach(id=>$(id).onchange=draw);$('filter').oninput=draw;
-function renderComp(){const rows=cs(currentStore);$('compRows').innerHTML=rows.map((c,i)=>`<tr><td>${E(c.competitor_type)}</td><td>${E(c.competitor_name)}</td><td>${E(c.coordinates)}</td><td>${E(c.google_maps_url)}</td><td>${show(c.appeared_on)}</td><td>${c.distance_m}m</td><td>${E(c.status)}</td><td><button class="btn" data-edit="${i}">Sửa</button></td></tr>`).join('')||'<tr><td colspan="8">Chưa có đối thủ.</td></tr>'}function loadStore(){const s=stores().find(x=>x.store_code===$('storeCode').value.trim());if(!s)return feedback('storeFeedback','Không tìm thấy mã CH',true);currentStore=s.store_code;$('storeForm').hidden=false;$('storeIdentity').textContent=`${s.store_code} · ${s.store_name} · QLKV: ${s.manager_name} · GĐV: ${s.gdv_name}`;const x=sw(currentStore);for(const [id,key] of Object.entries({group:'khtt_group_url',maps:'google_maps_url',members:'khtt_members',reviews:'google_reviews'}))$(id).value=x[key]??s[id==='members'?'khtt_members_initial':id==='reviews'?'google_reviews_initial':key]??'';for(const [id,key] of Object.entries({cht:'cht_count',chp:'chp_count',nv:'nvbh_c1_c2_count',pt:'nvbh_c3_count'}))$(id).value=x[key]??'';$('staffStandard').textContent='Định biên dự phóng (HRBP): '+(s.staffing_forecast??'—');calcFte();renderComp()}function calcFte(){const f=num($('cht').value)+num($('chp').value)+num($('nv').value)+.5*num($('pt').value),s=stores().find(x=>x.store_code===currentStore);$('fteInfo').textContent=`FTE thực tế: ${f.toFixed(1)} · Chênh lệch: ${(f-num(s?.staffing_forecast)).toFixed(1)}`;$('band').value=num($('members').value)<100?'<100 KH':num($('members').value)<=200?'100–200 KH':'>200 KH'}['cht','chp','nv','pt','members'].forEach(id=>$(id).oninput=calcFte);$('findStore').onclick=loadStore;$('storeCode').onkeydown=e=>{if(e.key==='Enter')loadStore()};for(const [id,submitted] of [['storeDraft',false],['storeSubmit',true]])$(id).onclick=async()=>{if(!ready)return feedback('storeFeedback','Mất kết nối D1',true);const v={group:$('group').value,maps:$('maps').value};let valid=true;for(const k of ['members','reviews','cht','chp','nv','pt']){v[k]=Number($(k).value);const pass=$(k).value!==''&&Number.isInteger(v[k])&&v[k]>=0;$(k).classList.toggle('invalid',!pass);if(!pass)valid=false}if(!valid||!/^https?:\/\//.test(v.group)||!/^https?:\/\//.test(v.maps))return feedback('storeFeedback','Thiếu thông tin bắt buộc',true);try{await api('/api/store-weekly','POST',{storeCode:currentStore,submitted,data:v});await sync(report());feedback('storeFeedback',submitted?'Đã nộp CH lên D1':'Đã lưu nháp CH')}catch(e){feedback('storeFeedback',e.message,true)}};function editComp(i=null){const x=i==null?null:cs(currentStore)[i];editCompId=x?.competitor_id||'';$('compEditor').hidden=false;for(const [id,key] of Object.entries({ceType:'competitor_type',ceName:'competitor_name',ceCoord:'coordinates',ceMap:'google_maps_url',ceDistance:'distance_m',ceStatus:'status'}))$(id).value=x?.[key]??(id==='ceType'?'Kingfood':id==='ceStatus'?'Đang hoạt động':'');$('ceDate').value=show(x?.appeared_on)}$('addComp').onclick=()=>editComp();$('compRows').onclick=e=>{const b=e.target.closest('[data-edit]');if(b)editComp(Number(b.dataset.edit))};$('ceCancel').onclick=()=>$('compEditor').hidden=true;$('ceSave').onclick=async()=>{const v={type:$('ceType').value,name:$('ceName').value,coord:$('ceCoord').value,map:$('ceMap').value,date:date($('ceDate').value),distance:Number($('ceDistance').value),status:$('ceStatus').value};try{await api('/api/competitor','POST',{storeCode:currentStore,id:editCompId||undefined,data:v});$('compEditor').hidden=true;await sync(report());renderComp();feedback('compFeedback','Đã lưu đối thủ lên D1')}catch(e){feedback('compFeedback',e.message,true)}};
-function loadManager(){const m=managers().find(x=>x.employee_id===$('managerCode').value.trim());if(!m)return feedback('managerFeedback','Không tìm thấy MNV',true);currentManager=m.employee_id;$('managerForm').hidden=false;const x=mw(currentManager),ss=stores().filter(s=>s.manager_employee_id===currentManager);$('managerIdentity').textContent=`${m.full_name} · ${m.gdv_name} · ${ss.length} CH`;$('planLabel').textContent=`Kế hoạch ${show(entry = mon()Plan())} – ${show(add(entry = mon()Plan(),6))}`;$('ly').value=fmt(data.ly.find(y=>y.employee_id===currentManager)?.w_ly_revenue);$('so').value=x.so_sll_forecast??'';$('retail').value=x.retail_forecast??'';$('gapAction').value=x.gap_action??'';$('shifts').innerHTML=['T2','T3','T4','T5','T6','T7','CN'].map((d,i)=>`<label>${d}<input data-shift="${i}" value="${E([x.shift_mon,x.shift_tue,x.shift_wed,x.shift_thu,x.shift_fri,x.shift_sat,x.shift_sun][i]||'')}"></label>`).join('');$('plans').innerHTML=ss.map(s=>{const p=sp(s.store_code);return `<div class="plan" data-plan="${E(s.store_code)}"><h3>${E(s.store_code)} · ${E(s.store_name)}</h3><div class="grid"><label>CHT<select data-f="chtStatus">${['Có','Kiêm nhiệm','CHP đứng chính','Không'].map(v=>`<option ${p.cht_status===v?'selected':''}>${v}</option>`).join('')}</select></label><label>Mã CH kiêm nhiệm<input data-f="acting" value="${E(p.acting_store_code)}"></label><label>Kế hoạch lấp đầy<input data-f="fill" value="${E(p.cht_fill_plan)}"></label><label>BASIC<select data-f="basic">${['Top','Middle','Flop'].map(v=>`<option ${p.basic_group===v?'selected':''}>${v}</option>`).join('')}</select></label><label>Tình trạng BASIC<select data-f="basicStatus">${['Đạt','Cần fix lại'].map(v=>`<option ${p.basic_status===v?'selected':''}>${v}</option>`).join('')}</select></label><label>Ngày fix<input data-f="fixDate" placeholder="dd/mm/yyyy" value="${show(p.basic_fix_date)}"></label><label>Hành động fix<input data-f="fixAction" value="${E(p.basic_fix_action)}"></label><label>Ngày hoạt náo<input data-f="eventDate" placeholder="dd/mm/yyyy" value="${show(p.event_date)}"></label><label>Target DT<input data-f="target" value="${p.event_target_revenue??''}"></label></div></div>`}).join('')} $('findManager').onclick=loadManager;$('managerCode').onkeydown=e=>{if(e.key==='Enter')loadManager()};for(const [id,submitted] of [['managerDraft',false],['managerSubmit',true]])$(id).onclick=async()=>{const shifts=[...document.querySelectorAll('[data-shift]')].map(x=>x.value.trim()),plans={};for(const el of document.querySelectorAll('[data-plan]')){const p={};el.querySelectorAll('[data-f]').forEach(x=>p[x.dataset.f]=x.value.trim());p.fixDate=date(p.fixDate);p.eventDate=date(p.eventDate);p.target=p.target?num(p.target):null;plans[el.dataset.plan]=p}try{await api('/api/manager-weekly','POST',{employeeId:currentManager,submitted,data:{so:num($('so').value),retail:num($('retail').value),gapAction:$('gapAction').value,shifts,plans}});await sync(report());feedback('managerFeedback',submitted?'Đã nộp kế hoạch lên D1':'Đã lưu nháp kế hoạch')}catch(e){feedback('managerFeedback',e.message,true)}};
-function renderImport(){$('importPeriod').textContent=`Tuần nạp: ${show(entry = mon()())} – ${show(add(entry = mon()(),6))} → W LY cho ${show(entry = mon()Plan())} – ${show(add(entry = mon()Plan(),6))}`;const d=data?.deadlines[0]?.deadline_at,local=d?new Date(Date.parse(d)+7*3600000).toISOString().slice(0,16):add(entry = mon()(),6)+'T12:00';$('deadlineDate').value=show(local.slice(0,10));$('deadlineTime').value=local.slice(11,16);$('deadlineStatus').textContent='Hạn hiện tại: '+show(local.slice(0,10))+' '+local.slice(11,16);$('sheetSummary').textContent=`D1: ${stores().length} CH · ${managers().length} QLKV · ${data?.competitors.length||0} đối thủ`}
-const mapping=(r,keys)=>get(r,keys),readSheet=(wb,n)=>{const name=wb.SheetNames.find(x=>norm(x)===norm(n));if(!name)throw Error('Thiếu sheet '+n);return XLSX.utils.sheet_to_json(wb.Sheets[name],{defval:'',raw:false,dateNF:'yyyy-mm-dd'})};$('importBtn').onclick=async()=>{const file=$('masterFile').files[0];if(!file)return feedback('importFeedback','Chưa chọn file Excel',true);if(typeof XLSX==='undefined')return feedback('importFeedback','Chưa tải được thư viện XLSX',true);$('importBtn').disabled=true;feedback('importFeedback','Đang kiểm tra và ghi dữ liệu...');try{const wb=XLSX.read(await file.arrayBuffer(),{type:'array',cellDates:true}),ch=readSheet(wb,'CH'),ql=readSheet(wb,'QLKV'),cp=readSheet(wb,'DoiThu'),mode=$('importMode').value;const managers=ql.map(r=>({employee_id:String(mapping(r,['MNV QLKV','MNV'])),full_name:mapping(r,['Tên QLKV']),gdv_name:mapping(r,['GĐV'])}));const stores=ch.map(r=>({store_code:String(mapping(r,['Mã CH'])),store_name:mapping(r,['Tên CH']),manager_employee_id:String(mapping(r,['MNV QLKV'])),manager_name:mapping(r,['Tên QLKV']),gdv_name:mapping(r,['GĐV']),staffing_forecast:mapping(r,['Định biên dự phóng'])||null,average_daily_revenue_previous_month:mapping(r,['DT TBN tháng trước'])||null,khtt_group_url:mapping(r,['Link Group KHTT']),google_maps_url:mapping(r,['Link Google Maps']),khtt_members_initial:mapping(r,['SL KHTT'])||null,google_reviews_initial:mapping(r,['Lượt đánh giá'])||null}));const competitors=cp.map((r,i)=>({store_code:String(mapping(r,['Mã CH'])),source_id:i,rowIndex:i+2,type:mapping(r,['Loại đối thủ']),name:mapping(r,['Tên đối thủ']),coord:mapping(r,['Tọa độ']),map:mapping(r,['Link Google Maps']),date:date(mapping(r,['Thời gian xuất hiện','Ngày xuất hiện'])),distance:mapping(r,['Khoảng cách (m)']),status:mapping(r,['Tình trạng'])||'Đang hoạt động'}));const weeklyLy=ql.map(r=>({employee_id:String(mapping(r,['MNV QLKV','MNV'])),w_ly_revenue:num(mapping(r,['Doanh thu W LY']))}));if(mode==='weekly'&&competitors.length&&!data?.competitors.length)throw Error('D1 chưa có đối thủ. Chọn Sửa master hoặc Khởi tạo lần đầu để nạp sheet DoiThu.');const v=await api('/api/admin/import','POST',{mode,reportWeek:entry = mon()(),fileName:file.name,managers,stores,competitors:mode==='weekly'?[]:competitors,weeklyLy},true);await sync(entry = mon()());feedback('importFeedback',`Đã ghi D1: ${v.stores} CH · ${v.managers} QLKV · ${v.competitors} đối thủ · ${v.weeklyLy} W LY (tuần ${show(v.planWeek)}).`)}catch(e){feedback('importFeedback','Import thất bại: '+e.message,true);if(e.details?.length){const d=document.createElement('div');d.className='scroll';d.innerHTML='<table><tr><th>Dòng</th><th>Mã CH</th><th>Lỗi</th></tr>'+e.details.map(x=>`<tr><td>${x.row}</td><td>${E(x.storeCode)}</td><td>${E(x.reason)}</td></tr>`).join('')+'</table>';$('importFeedback').append(d)}}finally{$('importBtn').disabled=false}};$('saveDeadline').onclick=async()=>{const d=date($('deadlineDate').value),t=$('deadlineTime').value;if(!d||!t)return feedback('deadlineFeedback','Ngày giờ không hợp lệ',true);try{const at=new Date(d+'T'+t+':00+07:00').toISOString().replace(/\.\d{3}Z$/,'Z');await api('/api/admin/deadline','POST',{reportWeek:report(),deadlineAt:at},true);await sync(report());renderImport();feedback('deadlineFeedback','Đã lưu deadline '+show(d)+' '+t)}catch(e){feedback('deadlineFeedback',e.message,true)}};function exportBook(sheets,file){if(typeof XLSX==='undefined')return;const wb=XLSX.utils.book_new();for(const [name,rows] of sheets)XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows.length?rows:[{ThongBao:'Chưa có dữ liệu'}]),name);XLSX.writeFile(wb,file)}function exportReport(){if(!data)return;exportBook([['TongHop_CH',data.stores],['KeHoach_QLKV',data.managerWeekly],['KeHoach_CH',data.storePlans],['DoiThu',data.competitors]],'PORTAL01_'+report()+'.xlsx')}$('export').onclick=exportReport;$('exportReport').onclick=exportReport;$('downloadMaster').onclick=()=>exportBook([['CH',data.stores],['QLKV',data.managers],['DoiThu',data.competitors]],'PORTAL01_Master_D1.xlsx');options();connect();})();
-</script></body></html>
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D8292F'/%3E%3Cpath d='M27 14h10v13h13v10H37v13H27V37H14V27h13z' fill='white'/%3E%3C/svg%3E">
+<link rel="alternate icon" href="favicon.ico">
+<title>WCM MNM URBAN MN | PORTAL 01 v2.9</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+/* ===== Design tokens: mọi kích thước, khoảng cách, màu đều lấy từ đây ===== */
+:root{
+  --red:#D8292F; --red-deep:#A81721; --red-pale:#FFF0ED; --bg:#FAF8F6; --gold:#F4B740;
+  --ink:#392C2D; --ink-2:#694F50; --muted:#7D6B6B; --line:#EBDFDC; --line-2:#DACAC7; --white:#fff;
+  --ok:#176043; --ok-bg:#EAF7EE; --ok-line:#1A8B57; --bad:#A33D28; --bad-bg:#FFF1E9; --bad-line:#BD342D;
+  --sp-1:6px; --sp-2:12px; --sp-3:16px; --sp-4:20px; --sp-5:24px;
+  --radius:12px; --radius-sm:8px; --ctl-h:44px; --panel-h:380px; --side-w:248px;
+  font:14px/1.5 "Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--bg);
+}
+*{box-sizing:border-box}
+body{margin:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* ===== Sidebar ===== */
+aside{width:var(--side-w);position:fixed;inset:0 auto 0 0;background:var(--white);border-right:1px solid var(--line);padding:var(--sp-4) var(--sp-2);display:flex;flex-direction:column}
+.brand{display:grid;gap:var(--sp-2);padding:0 var(--sp-1) var(--sp-4);border-bottom:1px solid var(--line)}
+.brand .logo{height:36px;width:auto;max-width:100%;display:block;object-fit:contain;object-position:left}
+.brand-name{font-weight:800;color:var(--red-deep);font-size:16px;line-height:1.3}
+.brand-name small{display:block;font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.5px}
+.group{color:var(--red);font-size:11px;letter-spacing:1px;font-weight:800;margin:var(--sp-4) var(--sp-1) var(--sp-1)}
+nav button,nav a{display:flex;align-items:center;width:100%;min-height:var(--ctl-h);padding:0 var(--sp-2);text-align:left;border:0;background:none;border-radius:var(--radius-sm);color:var(--ink-2);font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+nav button:hover,nav a:hover{background:var(--bg)}
+nav button.active{background:var(--red-pale);color:var(--red)}
+aside footer{margin-top:auto;font-size:12px;line-height:2;color:var(--ink-2)}
+.version{background:var(--red);color:var(--white);border-radius:5px;padding:3px 9px}
+
+/* ===== Layout ===== */
+main{margin-left:var(--side-w)}
+.top{position:relative;background:var(--white);border-bottom:1px solid var(--line);padding:var(--sp-3) var(--sp-5);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-2);flex-wrap:wrap;min-height:76px}
+.top>b{font-size:18px;color:var(--red-deep)}
+.top .row{gap:var(--sp-2)}
+.top select{width:auto;min-width:215px;max-width:100%}
+.content{max-width:1450px;margin:auto;padding:var(--sp-4)}
+section{display:grid;gap:var(--sp-3)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3);align-items:end}
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3)}
+.row{display:flex;gap:var(--sp-2);align-items:center;flex-wrap:wrap}
+.row.between{justify-content:space-between}
+
+/* ===== Card: khoảng cách trong thẻ do một quy tắc duy nhất điều khiển ===== */
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp-4)}
+.card>*{margin:0}
+.card>*+*{margin-top:var(--sp-3)}
+.card>h2+*{margin-top:var(--sp-2)}
+.card h2{font-size:18px;line-height:1.3;color:var(--red-deep)}
+.card h3{font-size:15px;color:var(--red);margin:0}
+.card hr{border:0;border-top:1px solid var(--line);margin:var(--sp-4) 0}
+.card.flat{padding:0;border:0;background:none}
+.panel{height:var(--panel-h);display:flex;flex-direction:column;overflow:hidden}
+.panel .scroll{flex:1;min-height:0}
+
+/* ===== Controls: cùng chiều cao, bo góc, font ===== */
+label{display:grid;gap:var(--sp-1);font-weight:650;font-size:12px;color:var(--ink-2);align-content:end}
+input,select,textarea{width:100%;height:var(--ctl-h);border:1px solid var(--line-2);border-radius:var(--radius-sm);padding:0 var(--sp-2);font:inherit;color:var(--ink);background:var(--white)}
+textarea{height:auto;min-height:96px;padding:var(--sp-2);resize:vertical}
+input[readonly]{background:var(--bg)}
+input[type=file]{padding:9px var(--sp-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-1);height:var(--ctl-h);padding:0 var(--sp-3);border:0;border-radius:var(--radius-sm);background:var(--red-pale);color:var(--red-deep);font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(.97)}
+.btn.primary{background:var(--red-deep);color:var(--white)}
+.btn.sm{height:32px;padding:0 var(--sp-2);font-size:12px}
+.btn:disabled{opacity:.55;cursor:wait}
+.chip{display:inline-flex;align-items:center;height:var(--ctl-h);padding:0 var(--sp-3);border-radius:var(--radius-sm);border:1px solid var(--line-2);background:var(--white);font:inherit;font-weight:700;font-size:13px;color:var(--muted);cursor:default}
+.chip[data-state=ok]{color:var(--ok);border-color:var(--ok-line);background:var(--ok-bg)}
+.chip[data-state=bad]{color:var(--bad);border-color:var(--bad-line);background:var(--bad-bg);cursor:pointer}
+.required:after{content:' *';color:var(--red)}
+.invalid{border:2px solid var(--red)!important}
+.muted{color:var(--muted);font-size:12px;line-height:1.6}
+
+/* ===== Thông báo thao tác: luôn nằm dưới nút thao tác ===== */
+.action-msg{padding:var(--sp-2) var(--sp-3);background:var(--ok-bg);color:var(--ok);border-left:4px solid var(--ok-line);border-radius:7px}
+.action-msg.bad{background:var(--bad-bg);color:var(--bad);border-left-color:var(--bad-line)}
+.notice{background:var(--red-pale);padding:var(--sp-2) var(--sp-3);border-radius:7px}
+#topNotice{position:absolute;right:var(--sp-5);top:calc(100% + var(--sp-1));z-index:5;max-width:360px;box-shadow:0 8px 24px #0002}
+
+/* ===== KPI / bảng / biểu đồ ===== */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-3)}
+.kpi{background:var(--red-pale);border-radius:10px;padding:var(--sp-3);color:var(--ink-2);font-weight:650}
+.kpi strong{display:block;color:var(--red);font-size:26px;line-height:1.2;margin-top:var(--sp-1)}
+.scroll{overflow:auto;max-height:380px}
+table{border-collapse:collapse;width:100%;min-width:760px}
+td,th{padding:10px var(--sp-2);text-align:left;border-bottom:1px solid var(--line);font-size:13px;vertical-align:middle}
+th{background:#FFF6F4;color:var(--ink-2);position:sticky;top:0}
+.item{padding:10px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item p{margin:var(--sp-1) 0 0}
+.item-h{display:flex;justify-content:space-between;gap:var(--sp-2);align-items:baseline}
+.bar-row{display:grid;grid-template-columns:64px minmax(0,1fr) 96px;gap:var(--sp-2);align-items:center;margin-top:var(--sp-1);font-size:12px}
+.bar-row b{text-align:right}
+.bar{height:10px;background:#F0E8E6;border-radius:8px;overflow:hidden}
+.fill{height:100%;background:var(--red);border-radius:8px}
+.fill.ly{background:#B9A9A6}
+.fill.gold{background:var(--gold)}
+.dv{display:grid;grid-template-columns:1fr 1fr;height:10px;background:#F0E8E6;border-radius:8px;overflow:hidden;margin-top:var(--sp-1)}
+.dv i{display:block;height:100%}
+.dv .l{display:flex;justify-content:flex-end;border-right:2px solid var(--white)}
+.dv .l i{background:var(--red)}
+.dv .r i{background:var(--gold)}
+.neg{color:var(--red);font-weight:700}.pos{color:#9A6A00;font-weight:700}.zero{color:var(--ok);font-weight:700}
+.subhead{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.4px;margin:var(--sp-2) 0 0}
+.subhead:first-child{margin-top:0}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-2)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--sp-1)}
+.cal div{text-align:center;background:var(--red-pale);padding:var(--sp-2) 4px;border-radius:7px;font-size:12px}
+.cal strong{display:block;font-size:20px;line-height:1.3;color:var(--red)}
+
+/* ===== Form CH / QLKV ===== */
+.staff{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-3);align-items:end}
+.seven{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--sp-2)}
+.seven input{text-align:center}
+.plan{padding:var(--sp-4) 0;border-top:1px solid var(--line);display:grid;gap:var(--sp-3)}
+.plan:first-child{border-top:0;padding-top:0}
+.plan h3{margin:0}
+
+dialog{border:0;border-radius:var(--radius);padding:var(--sp-5);max-width:400px;width:90%;box-shadow:0 20px 60px #0004}
+dialog::backdrop{background:#0008}
+dialog>*{margin:0}
+dialog>*+*{margin-top:var(--sp-3)}
+
+@media(max-width:950px){
+  .twocol{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:750px){
+  aside{position:static;width:auto}
+  nav{display:flex;flex-wrap:wrap;gap:var(--sp-1)}
+  .group{width:100%}
+  nav button,nav a{width:auto}
+  aside footer{display:none}
+  main{margin:0}
+  .top{padding:var(--sp-2)}
+  .content{padding:var(--sp-2)}
+  .grid{grid-template-columns:1fr}
+  .staff,.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .seven{overflow-x:auto;grid-template-columns:repeat(7,minmax(85px,1fr))}
+  .bar-row{grid-template-columns:56px minmax(0,1fr) 84px}
+}
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand">
+    <!-- Ưu tiên logo chính thức: đặt file logo.png (hoặc logo.svg) ở thư mục gốc repo, trang sẽ tự dùng. Nếu chưa có thì dùng logo dự phòng bên dưới. -->
+    <img class="logo" id="logoImg" src="logo.png" alt="WinMart+" hidden onload="this.hidden=false;document.getElementById('logoSvg').hidden=true">
+    <svg class="logo" id="logoSvg" viewBox="0 0 176 40" role="img" aria-label="WinMart+" xmlns="http://www.w3.org/2000/svg">
+      <rect width="176" height="40" rx="10" fill="#D8292F"/>
+      <text x="14" y="27" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#fff" letter-spacing="-.3">WinMart</text>
+      <circle cx="149" cy="20" r="13" fill="#fff"/>
+      <path d="M147 12h4v6h6v4h-6v6h-4v-6h-6v-4h6z" fill="#D8292F"/>
+    </svg>
+    <div class="brand-name">WCM MNM URBAN MN<small>PORTAL 01</small></div>
+  </div>
+  <nav>
+    <div class="group">WEEKLY ACTION PLAN</div>
+    <button data-page="store">01 · CH cập nhật</button>
+    <button data-page="manager">02 · QLKV cập nhật</button>
+    <button data-page="dashboard" class="active">03 · Dashboard</button>
+    <button data-page="import">04 · Cấu hình</button>
+    <div class="group">CHỨC NĂNG KHÁC</div>
+    <a href="https://ubmntatnien26.vynn-work.workers.dev" target="_blank" rel="noopener noreferrer">✦ YEP 2026 ↗</a>
+  </nav>
+  <footer>Ngọc Vỹ - Team HTTM Urban MN<br>Project: PORTAL 01 • <b class="version">v2.9</b></footer>
+</aside>
+
+<main>
+  <div class="top">
+    <b id="title">Dashboard</b>
+    <div class="row">
+      <select id="week"></select>
+      <button id="online" class="chip" data-state="wait" type="button">● Đang kết nối...</button>
+      <button id="refresh" class="btn" type="button">↻ Làm mới</button>
+      <button id="export" class="btn primary" type="button">⇩ Excel</button>
+    </div>
+    <div id="topNotice" hidden></div>
+  </div>
+
+  <div class="content">
+    <!-- ================= DASHBOARD ================= -->
+    <section id="dashboard">
+      <div class="card">
+        <h2>Tổng quan tuần</h2>
+        <p id="weekInfo" class="muted"></p>
+        <div class="kpis" id="kpis"></div>
+      </div>
+      <div class="grid card">
+        <label>GĐV<select id="gdvFilter"></select></label>
+        <label>QLKV<select id="qlkvFilter"></select></label>
+        <label>Trạng thái<select id="statusFilter">
+          <option value="">Tất cả</option>
+          <option value="submitted">Đã nộp</option>
+          <option value="pending">Chưa nộp</option>
+        </select></label>
+      </div>
+      <div class="twocol">
+        <div class="card panel"><h2>Doanh thu theo GĐV · W LY / Dự kiến</h2><div class="scroll" id="revenueChart"></div></div>
+        <div class="card panel"><h2>Hành động đóng GAP</h2><div class="scroll" id="gapList"></div></div>
+        <div class="card panel"><h2>Chênh lệch FTE so với định biên HRBP</h2><div class="scroll" id="fteChart"></div></div>
+        <div class="card panel"><h2>Khoảng trống CHT</h2><div class="scroll" id="chtList"></div></div>
+        <div class="card panel"><h2>Ma trận BASIC</h2><div id="basicSummary" class="mini"></div><p class="muted">CH cần fix</p><div class="scroll" id="basicFixList"></div></div>
+        <div class="card panel"><h2>Lịch hoạt náo T2–CN</h2><div class="cal" id="eventCalendar"></div><p class="muted">Danh sách chi tiết</p><div class="scroll" id="eventList"></div></div>
+        <div class="card panel"><h2>KHTT &amp; Google Maps</h2><div class="scroll" id="comms"></div></div>
+        <div class="card panel"><h2>Đối thủ dưới 500m</h2><div class="scroll" id="competition"></div></div>
+      </div>
+      <div class="card">
+        <div class="row between"><h2>Danh sách CH</h2><input id="filter" placeholder="Tìm mã CH, tên CH, QLKV" style="max-width:310px"></div>
+        <div class="scroll"><table><thead><tr><th>Mã CH</th><th>Tên CH</th><th>QLKV</th><th>KHTT</th><th>FTE</th><th>CHT</th><th>BASIC</th><th>Trạng thái</th></tr></thead><tbody id="overview"></tbody></table></div>
+      </div>
+    </section>
+
+    <!-- ================= 01 CH ================= -->
+    <section id="store" hidden>
+      <div class="card">
+        <h2>Tra cứu cửa hàng</h2>
+        <div class="row"><input id="storeCode" placeholder="Mã CH" style="max-width:240px"><button id="findStore" class="btn primary" type="button">Tra cứu</button></div>
+        <p id="storeIdentity" class="muted"></p>
+        <div id="storeLookupFeedback"></div>
+      </div>
+      <div id="storeForm" hidden style="display:grid;gap:var(--sp-3)">
+        <div class="card">
+          <h2>I. Truyền thông</h2>
+          <div class="grid">
+            <label class="required">Link group KHTT<input id="group" data-required></label>
+            <label class="required">Thành viên KHTT<input id="members" type="number" min="0" data-required></label>
+            <label>Nhóm<input id="band" readonly></label>
+            <label class="required">Google Maps<input id="maps" data-required></label>
+            <label class="required">Lượt đánh giá<input id="reviews" type="number" min="0" data-required></label>
+          </div>
+        </div>
+        <div class="card">
+          <h2>II. Nhân sự</h2>
+          <p id="staffStandard" class="muted"></p>
+          <div class="staff">
+            <label class="required">CHT<input id="cht" type="number" min="0" data-required></label>
+            <label class="required">CHP/CHP TS<input id="chp" type="number" min="0" data-required></label>
+            <label class="required">NVBH C1/C2<input id="nv" type="number" min="0" data-required></label>
+            <label class="required">NVBH C3<input id="pt" type="number" min="0" data-required></label>
+          </div>
+          <p id="fteInfo" class="notice"></p>
+        </div>
+        <div class="card">
+          <div class="row between"><h2>III. Đối thủ</h2><button id="addComp" class="btn" type="button">+ Bổ sung</button></div>
+          <div id="compEditor" hidden class="notice" style="display:grid;gap:var(--sp-3)">
+            <div class="grid">
+              <label>Loại<select id="ceType"><option>Kingfood</option><option>Bách hóa xanh</option><option>Khác</option></select></label>
+              <label>Tên<input id="ceName"></label>
+              <label>Tọa độ<input id="ceCoord"></label>
+              <label>Link Maps<input id="ceMap"></label>
+              <label>Ngày xuất hiện (dd/mm/yyyy)<input id="ceDate"></label>
+              <label>Khoảng cách (m)<input id="ceDistance" type="number" min="0"></label>
+              <label>Trạng thái<select id="ceStatus"><option>Đang hoạt động</option><option>Đóng cửa</option></select></label>
+            </div>
+            <div class="row"><button id="ceCancel" class="btn" type="button">Hủy</button><button id="ceSave" class="btn primary" type="button">Lưu đối thủ</button></div>
+          </div>
+          <div class="scroll"><table><thead><tr><th>Loại</th><th>Tên</th><th>Tọa độ</th><th>Google Maps</th><th>Ngày</th><th>Khoảng cách</th><th>Trạng thái</th><th></th></tr></thead><tbody id="compRows"></tbody></table></div>
+          <div id="compFeedback"></div>
+        </div>
+        <div class="card">
+          <div class="row"><button id="storeDraft" class="btn" type="button">Lưu nháp</button><button id="storeSubmit" class="btn primary" type="button">CH nộp cập nhật</button></div>
+          <div id="storeFeedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 QLKV ================= -->
+    <section id="manager" hidden>
+      <div class="card">
+        <h2>Tra cứu QLKV</h2>
+        <div class="row"><input id="managerCode" placeholder="MNV QLKV" style="max-width:230px"><button id="findManager" class="btn primary" type="button">Tra cứu</button></div>
+        <p id="managerIdentity" class="muted"></p>
+        <div id="managerLookupFeedback"></div>
+      </div>
+      <div id="managerForm" hidden style="display:grid;gap:var(--sp-3)">
+        <div class="card">
+          <h2>I. Kế hoạch tuần sau</h2>
+          <p id="planLabel" class="notice"></p>
+          <div class="grid">
+            <label>Doanh thu W LY<input id="ly" readonly></label>
+            <label>SO/SLL dự kiến<input id="so" inputmode="numeric" class="money"></label>
+            <label>Bán lẻ dự kiến<input id="retail" inputmode="numeric" class="money"></label>
+          </div>
+          <label>Hành động đóng GAP<textarea id="gapAction"></textarea></label>
+          <h3>Lịch làm việc T2–CN</h3>
+          <div id="shifts" class="seven"></div>
+        </div>
+        <div class="card"><h2>II. Kế hoạch CH</h2><div id="plans"></div></div>
+        <div class="card">
+          <div class="row"><button id="managerDraft" class="btn" type="button">Lưu nháp</button><button id="managerSubmit" class="btn primary" type="button">QLKV nộp kế hoạch</button></div>
+          <div id="managerFeedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04 CẤU HÌNH ================= -->
+    <section id="import" hidden>
+      <div class="twocol">
+        <div class="card">
+          <h2>Import master Excel</h2>
+          <p id="importPeriod" class="notice"></p>
+          <label>Chế độ<select id="importMode">
+            <option value="weekly">Cập nhật W LY tuần sau</option>
+            <option value="repair">Sửa master / bổ sung đối thủ</option>
+            <option value="initial">Khởi tạo master lần đầu</option>
+          </select></label>
+          <input id="masterFile" type="file" accept=".xlsx,.xls">
+          <div class="row"><button id="importBtn" class="btn primary" type="button">Nạp master</button><button id="downloadMaster" class="btn" type="button">Tải master</button></div>
+          <div id="importFeedback"></div>
+          <div id="sheetSummary" class="muted"></div>
+        </div>
+        <div class="card">
+          <h2>Cài đặt hạn cập nhật</h2>
+          <label>Ngày (dd/mm/yyyy)<input id="deadlineDate"></label>
+          <label>Giờ<input id="deadlineTime" type="time"></label>
+          <button id="saveDeadline" class="btn primary" type="button">Lưu deadline</button>
+          <div id="deadlineFeedback"></div>
+          <p id="deadlineStatus" class="muted"></p>
+          <hr>
+          <h2>Xuất Excel</h2>
+          <button id="exportReport" class="btn primary" type="button">Xuất báo cáo</button>
+          <div id="exportFeedback"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<dialog id="adminModal">
+  <h2>Xác thực ADMIN</h2>
+  <label>ADMIN KEY<input id="adminKey" type="password"></label>
+  <p id="adminError" class="muted"></p>
+  <div class="row"><button id="adminCancel" class="btn" type="button">Hủy</button><button id="adminConfirm" class="btn primary" type="button">Xác nhận</button></div>
+</dialog>
+
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const API='https://wcm-mnm-urban-portal-api.vynn-work.workers.dev';
+
+/* ---------- Tiện ích ---------- */
+const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').toLowerCase().replace(/[^a-z0-9]/g,'');
+const get=(r,keys)=>{for(const k of keys){const x=Object.keys(r||{}).find(t=>norm(t)===norm(k));if(x&&r[x]!=null&&r[x]!=='')return r[x]}return ''};
+const num=v=>Number(String(v??'0').replace(/,/g,''))||0;
+const fmt=v=>Math.round(num(v)).toLocaleString('en-US');
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const add=(s,n)=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return iso(d)};
+const mon=()=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);return iso(d)};
+const show=s=>s?String(s).slice(8,10)+'/'+String(s).slice(5,7)+'/'+String(s).slice(0,4):'';
+const date=s=>{const x=String(s||'').trim();
+  if(/^\d{4}-\d{2}-\d{2}/.test(x))return x.slice(0,10);
+  if(/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(x)){const[d,m,y]=x.split('/');return y+'-'+m.padStart(2,'0')+'-'+d.padStart(2,'0')}
+  return ''};
+
+/* ---------- Trạng thái ---------- */
+// data: dữ liệu theo tuần đang chọn ở bộ lọc Dashboard (số liệu CH, KHTT, FTE, trạng thái nộp).
+// cur : dữ liệu của tuần hiện tại (tuần nhập liệu). Form CH/QLKV, kế hoạch QLKV, deadline luôn dùng cur,
+//       độc lập với bộ lọc tuần của Dashboard (baseline: plan week = Monday hiện tại + 7).
+let data=null,cur=null,adminKey='',currentStore='',currentManager='',editCompId='',ready=false,nextReady=false,lastErr='',retryTimer=null;
+const entry=()=>mon(),entryPlan=()=>add(entry(),7),report=()=>$('week').value||entry(),plan=entryPlan;
+
+const feedback=(id,msg,bad=false)=>{$(id).innerHTML='<div class="action-msg '+(bad?'bad':'')+'">'+E(msg)+'</div>'};
+const clear=()=>document.querySelectorAll('[id$="Feedback"]').forEach(x=>x.innerHTML='');
+let topTimer=null;
+const topNotice=(msg,bad=false)=>{const el=$('topNotice');el.hidden=false;el.className='action-msg '+(bad?'bad':'');el.textContent=msg;clearTimeout(topTimer);topTimer=setTimeout(()=>el.hidden=true,5000)};
+
+function setOnline(state,msg=''){
+  const el=$('online');el.dataset.state=state;
+  el.textContent=state==='ok'?'● Hệ thống trực tuyến':state==='wait'?'● Đang kết nối...':'● Mất kết nối'+(msg?': '+msg:'');
+  el.title=state==='bad'?'Bấm để thử kết nối lại':'';
+}
+
+/* ---------- API ---------- */
+async function api(path,method='GET',body=null,admin=false){
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),20000);
+  let r,v;
+  try{
+    r=await fetch(API+path,{method,headers:{'Content-Type':'application/json',...(admin?{'X-Admin-Key':adminKey}:{})},body:body?JSON.stringify(body):undefined,cache:'no-store',signal:ctrl.signal});
+  }catch(e){
+    throw new Error(e.name==='AbortError'?'API phản hồi quá 20 giây':'Không gọi được API (mạng hoặc CORS)');
+  }finally{clearTimeout(timer)}
+  try{v=await r.json()}catch(e){throw new Error('API không trả về JSON (HTTP '+r.status+'). Kiểm tra Worker API chưa bị ghi đè bằng HTML')}
+  if(!r.ok||!v.ok){const e=new Error(v.error||'API lỗi (HTTP '+r.status+')');e.details=v.details;throw e}
+  return v;
+}
+
+/* ---------- Điều hướng ---------- */
+function nav(p){
+  clear();
+  ['dashboard','store','manager','import'].forEach(id=>$(id).hidden=id!==p);
+  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===p));
+  $('title').textContent={dashboard:'Dashboard',store:'CH cập nhật',manager:'QLKV cập nhật',import:'Cấu hình'}[p];
+  if(p==='dashboard')safeDraw();
+  if(p==='import')renderImport();
+}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>b.dataset.page==='import'&&!adminKey?$('adminModal').showModal():nav(b.dataset.page));
+$('adminCancel').onclick=()=>$('adminModal').close();
+$('adminConfirm').onclick=async()=>{
+  adminKey=$('adminKey').value;
+  try{await api('/api/admin/verify','POST',{},true);$('adminModal').close();$('adminError').textContent='';nav('import')}
+  catch(e){adminKey='';$('adminError').textContent=e.message}
+};
+$('adminKey').onkeydown=e=>{if(e.key==='Enter')$('adminConfirm').click()};
+
+/* ---------- Kết nối & đồng bộ ---------- */
+function options(){
+  const select=$('week'),selected=select.value,e0=entry(),dates=[];
+  for(let i=-5;i<=0;i++)dates.push(add(e0,7*i));
+  if(nextReady)dates.push(add(e0,7));
+  select.innerHTML=dates.map(d=>`<option value="${d}">${show(d)} – ${show(add(d,6))}</option>`).join('');
+  select.value=dates.includes(selected)?selected:e0;
+}
+async function sync(w=report()){
+  const e=entry();
+  const v=await api('/api/bootstrap?week='+encodeURIComponent(w));
+  const c=w===e?v:await api('/api/bootstrap?week='+encodeURIComponent(e));
+  data=v;cur=c;ready=true;lastErr='';
+  nextReady=(c.ly||[]).some(r=>r.w_ly_revenue!==null&&r.w_ly_revenue!==undefined&&Number.isFinite(Number(r.w_ly_revenue)));
+  options();
+  setOnline('ok');
+  safeDraw();
+  return v;
+}
+function scheduleRetry(){clearTimeout(retryTimer);retryTimer=setTimeout(()=>{if(!ready)connect()},30000)}
+async function connect(){
+  setOnline('wait');
+  try{await api('/api/health')}
+  catch(e){ready=false;lastErr='API: '+e.message;setOnline('bad',lastErr);scheduleRetry();return}
+  try{await sync(entry())}
+  catch(e){ready=false;lastErr='D1: '+e.message;setOnline('bad',lastErr);scheduleRetry()}
+}
+$('online').onclick=()=>{if(!ready)connect()};
+$('refresh').onclick=()=>sync(report()).catch(e=>{ready=false;lastErr='D1: '+e.message;setOnline('bad',lastErr);scheduleRetry()});
+$('week').onchange=()=>sync(report()).catch(e=>{ready=false;lastErr='D1: '+e.message;setOnline('bad',lastErr)});
+
+/* ---------- Truy xuất dữ liệu ---------- */
+const stores=()=>(cur||data)?.stores||[];
+const managers=()=>(cur||data)?.managers||[];
+const swOf=(src,c)=>src?.storeWeekly?.find(x=>x.store_code===c)||{};
+const mwOf=(src,id)=>src?.managerWeekly?.find(x=>x.employee_id===id)||{};
+const spOf=(src,c)=>src?.storePlans?.find(x=>x.store_code===c)||{};
+const swD=c=>swOf(data,c);                // số liệu CH theo tuần lọc Dashboard
+const swC=c=>swOf(cur,c),mwC=id=>mwOf(cur,id),spC=c=>spOf(cur,c);   // tuần hiện tại / tuần kế hoạch
+const compOf=c=>(cur?.competitors||[]).filter(x=>x.store_code===c);
+const managerFor=s=>s.manager_employee_id;
+const fteOf=x=>num(x.cht_count)+num(x.chp_count)+num(x.nvbh_c1_c2_count)+.5*num(x.nvbh_c3_count);
+
+/* ---------- Dashboard ---------- */
+function safeDraw(){
+  try{draw()}
+  catch(e){console.error(e);$('weekInfo').textContent='Lỗi hiển thị dashboard: '+e.message}
+}
+const bar=(label,n,max,cls='')=>`<div class="item"><div class="item-h"><span>${E(label)}</span><b>${fmt(n)}</b></div><div class="bar"><div class="fill ${cls}" style="width:${max?Math.min(100,100*n/max):0}%"></div></div></div>`;
+const empty=t=>`<p class="muted">${E(t||'Chưa có dữ liệu')}</p>`;
+
+function draw(){
+  if(!data)return;
+  const gdv=$('gdvFilter').value,ql=$('qlkvFilter').value,status=$('statusFilter').value;
+  const S=stores(),gs=[...new Set(S.map(s=>s.gdv_name).filter(Boolean))];
+  $('gdvFilter').innerHTML='<option value="">Tất cả GĐV</option>'+gs.map(g=>`<option>${E(g)}</option>`).join('');
+  $('gdvFilter').value=gdv;
+  $('qlkvFilter').innerHTML='<option value="">Tất cả QLKV</option>'+managers().filter(m=>!gdv||m.gdv_name===gdv).map(m=>`<option value="${E(m.employee_id)}">${E(m.full_name)}</option>`).join('');
+  $('qlkvFilter').value=ql;
+  const isSub=s=>swD(s.store_code).status==='submitted';
+  const ss=S.filter(s=>(!gdv||s.gdv_name===gdv)&&(!ql||managerFor(s)===ql)&&(!status||(status==='submitted'?isSub(s):!isSub(s))));
+  const mm=managers().filter(m=>ss.some(s=>managerFor(s)===m.employee_id));
+  $('weekInfo').textContent=`CH: ${show(report())} – ${show(add(report(),6))} · Kế hoạch QLKV (tuần hiện tại + 7 ngày, không phụ thuộc bộ lọc tuần): ${show(plan())} – ${show(add(plan(),6))}`;
+
+  // Đối thủ dưới 500m: chỉ tính CH đang hoạt động, khoảng cách < 500m (baseline)
+  const competitors=ss.flatMap(s=>compOf(s.store_code)).filter(c=>c.status!=='Đóng cửa'&&num(c.distance_m)<500);
+  $('kpis').innerHTML=[['Tổng CH',ss.length],['CH đã nộp',ss.filter(isSub).length],['QLKV',mm.length],['Đối thủ <500m',competitors.length]]
+    .map(([k,v])=>`<div class="kpi">${k}<strong>${fmt(v)}</strong></div>`).join('');
+
+  // Doanh thu theo GĐV: W LY (tuần kế hoạch) và dự kiến QLKV
+  const groups=new Map();
+  for(const m of mm){
+    const g=m.gdv_name||'Khác',v=groups.get(g)||{ly:0,fc:0};
+    v.ly+=num(cur.ly?.find(x=>x.employee_id===m.employee_id)?.w_ly_revenue);
+    const p=mwC(m.employee_id);v.fc+=num(p.so_sll_forecast)+num(p.retail_forecast);
+    groups.set(g,v);
+  }
+  const max=Math.max(1,...[...groups.values()].flatMap(x=>[x.ly,x.fc]));
+  $('revenueChart').innerHTML=[...groups].map(([g,v])=>{
+    const d=v.ly?(v.fc-v.ly)/v.ly*100:null;
+    const dtxt=d==null?'—':(d>=0?'+':'')+d.toFixed(1)+'%';
+    return `<div class="item"><div class="item-h"><b>${E(g)}</b><span class="${d==null?'muted':d>=0?'zero':'neg'}">${dtxt} so với W LY</span></div>`
+      +`<div class="bar-row"><span>W LY</span><div class="bar"><div class="fill ly" style="width:${100*v.ly/max}%"></div></div><b>${fmt(v.ly)}</b></div>`
+      +`<div class="bar-row"><span>Dự kiến</span><div class="bar"><div class="fill" style="width:${100*v.fc/max}%"></div></div><b>${fmt(v.fc)}</b></div></div>`;
+  }).join('')||empty();
+
+  $('gapList').innerHTML=mm.map(m=>`<div class="item"><b>${E(m.full_name)}</b><p>${E(mwC(m.employee_id).gap_action||'Chưa cập nhật')}</p></div>`).join('')||empty();
+
+  // FTE = CHT + CHP/CHP TS + NVBH C1/C2 + 0.5*NVBH C3, so với định biên dự phóng HRBP (baseline)
+  const fteRows=ss.map(s=>{
+    const x=swD(s.store_code);
+    if(x.cht_count==null||s.staffing_forecast==null||s.staffing_forecast==='')return null;
+    const f=fteOf(x),hr=num(s.staffing_forecast);
+    return {s,f,hr,diff:f-hr};
+  }).filter(Boolean).sort((a,b)=>Math.abs(b.diff)-Math.abs(a.diff));
+  const fmax=Math.max(1,...fteRows.map(r=>Math.abs(r.diff)));
+  const lack=fteRows.filter(r=>r.diff<-0.05).length,over=fteRows.filter(r=>r.diff>0.05).length;
+  $('fteChart').innerHTML=fteRows.length
+    ?`<p class="muted">Thiếu: <b class="neg">${lack}</b> CH · Thừa: <b class="pos">${over}</b> CH · Đủ: <b class="zero">${fteRows.length-lack-over}</b> CH</p>`
+      +fteRows.map(r=>{
+        const cls=r.diff<-0.05?'neg':r.diff>0.05?'pos':'zero',lbl=r.diff<-0.05?'Thiếu':r.diff>0.05?'Thừa':'Đủ';
+        const w=100*Math.abs(r.diff)/fmax;
+        return `<div class="item"><div class="item-h"><span>${E(r.s.store_code)} · ${E(r.s.store_name)}</span><b class="${cls}">${r.diff>0?'+':''}${r.diff.toFixed(1)}</b></div>`
+          +`<div class="dv"><div class="l">${r.diff<0?`<i style="width:${w}%"></i>`:''}</div><div class="r">${r.diff>0?`<i style="width:${w}%"></i>`:''}</div></div>`
+          +`<div class="muted">FTE ${r.f.toFixed(1)} · Định biên HRBP ${r.hr} · ${lbl}</div></div>`;
+      }).join('')
+    :empty('Chưa có CH nào cập nhật nhân sự kèm định biên HRBP');
+
+  $('chtList').innerHTML=ss.filter(s=>spC(s.store_code).cht_status&&spC(s.store_code).cht_status!=='Có').map(s=>{
+    const p=spC(s.store_code);
+    return `<div class="item"><div class="item-h"><b>${E(s.store_code)}</b><span>${E(p.cht_status)}</span></div>`
+      +(p.acting_store_code?`<p class="muted">Kiêm nhiệm CH: ${E(p.acting_store_code)}</p>`:'')
+      +(p.cht_fill_plan?`<p class="muted">Kế hoạch lấp đầy: ${E(p.cht_fill_plan)}</p>`:'')+`</div>`;
+  }).join('')||empty('Không có CH thiếu CHT');
+
+  $('basicSummary').innerHTML=['Top','Middle','Flop'].map(g=>`<div class="kpi">${g}<strong>${ss.filter(s=>spC(s.store_code).basic_group===g).length}</strong></div>`).join('');
+  $('basicFixList').innerHTML=ss.filter(s=>spC(s.store_code).basic_status==='Cần fix lại').map(s=>{
+    const p=spC(s.store_code);
+    return `<div class="item"><div class="item-h"><b>${E(s.store_code)}</b><span>${show(p.basic_fix_date)}</span></div><p>${E(p.basic_fix_action)}</p></div>`;
+  }).join('')||empty('Không có CH cần fix');
+
+  const days=Array.from({length:7},(_,i)=>add(plan(),i));
+  $('eventCalendar').innerHTML=days.map((d,i)=>`<div>${['T2','T3','T4','T5','T6','T7','CN'][i]}<br>${show(d).slice(0,5)}<strong>${ss.filter(s=>spC(s.store_code).event_date===d).length}</strong></div>`).join('');
+  $('eventList').innerHTML=ss.filter(s=>days.includes(spC(s.store_code).event_date)).map(s=>{
+    const p=spC(s.store_code);
+    return `<div class="item"><div class="item-h"><b>${E(s.store_code)} · ${show(p.event_date)}</b><span>${fmt(p.event_target_revenue)} VNĐ</span></div></div>`;
+  }).join('')||empty('Không có CH đăng ký hoạt náo');
+
+  $('comms').innerHTML=bar('KHTT có >=100 thành viên',ss.filter(s=>num(swD(s.store_code).khtt_members??s.khtt_members_initial)>=100).length,ss.length)
+    +bar('Maps >=50 đánh giá',ss.filter(s=>num(swD(s.store_code).google_reviews??s.google_reviews_initial)>=50).length,ss.length);
+
+  // Đối thủ: nhóm khoảng cách theo baseline (<100m, 100–<300m, 300–<500m), sau đó theo loại
+  const band=[['<100m',c=>num(c.distance_m)<100],['100–<300m',c=>num(c.distance_m)>=100&&num(c.distance_m)<300],['300–<500m',c=>num(c.distance_m)>=300&&num(c.distance_m)<500]];
+  $('competition').innerHTML=`<p class="subhead">THEO KHOẢNG CÁCH</p>`
+    +band.map(([t,f])=>bar(t,competitors.filter(f).length,competitors.length)).join('')
+    +`<p class="subhead">THEO LOẠI</p>`
+    +['Kingfood','Bách hóa xanh','Khác'].map(t=>bar(t,competitors.filter(c=>c.competitor_type===t).length,competitors.length)).join('');
+
+  const q=$('filter').value.toLowerCase();
+  $('overview').innerHTML=ss.filter(s=>(s.store_code+' '+s.store_name+' '+s.manager_name).toLowerCase().includes(q)).map(s=>{
+    const x=swD(s.store_code),p=spC(s.store_code);
+    return `<tr><td>${E(s.store_code)}</td><td>${E(s.store_name)}</td><td>${E(s.manager_name)}</td><td>${E(x.khtt_members??'—')}</td><td>${E(x.fte_actual??'—')}</td><td>${E(p.cht_status||'—')}</td><td>${E(p.basic_group||'—')}</td><td>${isSub(s)?'Đã nộp':'Chưa nộp'}</td></tr>`;
+  }).join('')||'<tr><td colspan="8">Chưa có dữ liệu.</td></tr>';
+}
+['gdvFilter','qlkvFilter','statusFilter'].forEach(id=>$(id).onchange=safeDraw);
+$('filter').oninput=safeDraw;
+
+/* ---------- 01 · CH cập nhật ---------- */
+function renderComp(){
+  const rows=compOf(currentStore);
+  $('compRows').innerHTML=rows.map((c,i)=>`<tr><td>${E(c.competitor_type)}</td><td>${E(c.competitor_name)}</td><td>${E(c.coordinates)}</td><td>${E(c.google_maps_url)}</td><td>${show(c.appeared_on)}</td><td>${E(c.distance_m)}m</td><td>${E(c.status)}</td><td><button class="btn sm" data-edit="${i}" type="button">Sửa</button></td></tr>`).join('')||'<tr><td colspan="8">Chưa có đối thủ.</td></tr>';
+}
+function needData(feedbackId){
+  if(cur)return true;
+  feedback(feedbackId,'Chưa tải được dữ liệu từ D1'+(lastErr?' ('+lastErr+')':'')+'. Bấm "↻ Làm mới" hoặc chờ hệ thống tự kết nối lại.',true);
+  return false;
+}
+function loadStore(){
+  if(!needData('storeLookupFeedback'))return;
+  const s=stores().find(x=>x.store_code===$('storeCode').value.trim());
+  if(!s){$('storeForm').hidden=true;return feedback('storeLookupFeedback','Không tìm thấy mã CH',true)}
+  $('storeLookupFeedback').innerHTML='';
+  currentStore=s.store_code;$('storeForm').hidden=false;
+  $('storeIdentity').textContent=`${s.store_code} · ${s.store_name} · QLKV: ${s.manager_name} · GĐV: ${s.gdv_name}`;
+  const x=swC(currentStore);
+  for(const [id,key] of Object.entries({group:'khtt_group_url',maps:'google_maps_url',members:'khtt_members',reviews:'google_reviews'}))
+    $(id).value=x[key]??s[id==='members'?'khtt_members_initial':id==='reviews'?'google_reviews_initial':key]??'';
+  for(const [id,key] of Object.entries({cht:'cht_count',chp:'chp_count',nv:'nvbh_c1_c2_count',pt:'nvbh_c3_count'}))$(id).value=x[key]??'';
+  $('staffStandard').textContent='Định biên dự phóng (HRBP): '+(s.staffing_forecast??'—');
+  calcFte();renderComp();
+}
+function calcFte(){
+  const f=num($('cht').value)+num($('chp').value)+num($('nv').value)+.5*num($('pt').value),s=stores().find(x=>x.store_code===currentStore);
+  $('fteInfo').textContent=`FTE thực tế: ${f.toFixed(1)} · Chênh lệch: ${(f-num(s?.staffing_forecast)).toFixed(1)}`;
+  const m=num($('members').value);
+  $('band').value=m<100?'<100 KH':m<=200?'100–200 KH':'>200 KH';
+}
+['cht','chp','nv','pt','members'].forEach(id=>$(id).oninput=calcFte);
+$('findStore').onclick=loadStore;
+$('storeCode').onkeydown=e=>{if(e.key==='Enter')loadStore()};
+
+for(const [id,submitted] of [['storeDraft',false],['storeSubmit',true]])$(id).onclick=async()=>{
+  if(!currentStore)return feedback('storeFeedback','Chưa chọn cửa hàng',true);
+  if(!ready)await connect();
+  if(!ready)return feedback('storeFeedback','Mất kết nối D1: '+lastErr,true);
+  const v={group:$('group').value.trim(),maps:$('maps').value.trim()};
+  let valid=true;
+  for(const k of ['members','reviews','cht','chp','nv','pt']){
+    v[k]=Number($(k).value);
+    const pass=$(k).value!==''&&Number.isInteger(v[k])&&v[k]>=0;
+    $(k).classList.toggle('invalid',!pass);if(!pass)valid=false;
+  }
+  for(const k of ['group','maps']){const ok=/^https?:\/\//.test(v[k]);$(k).classList.toggle('invalid',!ok);if(!ok)valid=false}
+  if(!valid)return feedback('storeFeedback','Thiếu hoặc sai thông tin bắt buộc (các ô viền đỏ)',true);
+  $(id).disabled=true;
+  try{
+    await api('/api/store-weekly','POST',{storeCode:currentStore,submitted,data:v});
+    await sync(report());
+    feedback('storeFeedback',submitted?'Đã nộp CH lên D1':'Đã lưu nháp CH');
+  }catch(e){feedback('storeFeedback',e.message,true)}
+  finally{$(id).disabled=false}
+};
+
+function editComp(i=null){
+  const x=i==null?null:compOf(currentStore)[i];
+  editCompId=x?.competitor_id||'';
+  $('compEditor').hidden=false;
+  for(const [id,key] of Object.entries({ceType:'competitor_type',ceName:'competitor_name',ceCoord:'coordinates',ceMap:'google_maps_url',ceDistance:'distance_m',ceStatus:'status'}))
+    $(id).value=x?.[key]??(id==='ceType'?'Kingfood':id==='ceStatus'?'Đang hoạt động':'');
+  $('ceDate').value=show(x?.appeared_on);
+}
+$('addComp').onclick=()=>editComp();
+$('compRows').onclick=e=>{const b=e.target.closest('[data-edit]');if(b)editComp(Number(b.dataset.edit))};
+$('ceCancel').onclick=()=>$('compEditor').hidden=true;
+$('ceSave').onclick=async()=>{
+  const v={type:$('ceType').value,name:$('ceName').value,coord:$('ceCoord').value,map:$('ceMap').value,date:date($('ceDate').value),distance:Number($('ceDistance').value),status:$('ceStatus').value};
+  $('ceSave').disabled=true;
+  try{
+    await api('/api/competitor','POST',{storeCode:currentStore,id:editCompId||undefined,data:v});
+    $('compEditor').hidden=true;
+    await sync(report());renderComp();
+    feedback('compFeedback','Đã lưu đối thủ lên D1');
+  }catch(e){feedback('compFeedback',e.message,true)}
+  finally{$('ceSave').disabled=false}
+};
+
+/* ---------- 02 · QLKV cập nhật ---------- */
+function loadManager(){
+  if(!needData('managerLookupFeedback'))return;
+  const m=managers().find(x=>x.employee_id===$('managerCode').value.trim());
+  if(!m){$('managerForm').hidden=true;return feedback('managerLookupFeedback','Không tìm thấy MNV',true)}
+  $('managerLookupFeedback').innerHTML='';
+  currentManager=m.employee_id;$('managerForm').hidden=false;
+  const x=mwC(currentManager),ss=stores().filter(s=>s.manager_employee_id===currentManager);
+  $('managerIdentity').textContent=`${m.full_name} · ${m.gdv_name} · ${ss.length} CH`;
+  $('planLabel').textContent=`Kế hoạch ${show(entryPlan())} – ${show(add(entryPlan(),6))}`;
+  $('ly').value=fmt(cur.ly?.find(y=>y.employee_id===currentManager)?.w_ly_revenue);
+  $('so').value=x.so_sll_forecast??'';$('retail').value=x.retail_forecast??'';$('gapAction').value=x.gap_action??'';
+  $('shifts').innerHTML=['T2','T3','T4','T5','T6','T7','CN'].map((d,i)=>`<label>${d}<input data-shift="${i}" value="${E([x.shift_mon,x.shift_tue,x.shift_wed,x.shift_thu,x.shift_fri,x.shift_sat,x.shift_sun][i]||'')}"></label>`).join('');
+  const sel=(arr,cur0)=>arr.map(v=>`<option ${cur0===v?'selected':''}>${v}</option>`).join('');
+  $('plans').innerHTML=ss.map(s=>{
+    const p=spC(s.store_code);
+    return `<div class="plan" data-plan="${E(s.store_code)}"><h3>${E(s.store_code)} · ${E(s.store_name)}</h3><div class="grid">`
+      +`<label>CHT<select data-f="chtStatus">${sel(['Có','Kiêm nhiệm','CHP đứng chính','Không'],p.cht_status)}</select></label>`
+      +`<label>Mã CH kiêm nhiệm<input data-f="acting" value="${E(p.acting_store_code)}"></label>`
+      +`<label>Kế hoạch lấp đầy<input data-f="fill" value="${E(p.cht_fill_plan)}"></label>`
+      +`<label>BASIC<select data-f="basic">${sel(['Top','Middle','Flop'],p.basic_group)}</select></label>`
+      +`<label>Tình trạng BASIC<select data-f="basicStatus">${sel(['Đạt','Cần fix lại'],p.basic_status)}</select></label>`
+      +`<label>Ngày fix<input data-f="fixDate" placeholder="dd/mm/yyyy" value="${show(p.basic_fix_date)}"></label>`
+      +`<label>Hành động fix<input data-f="fixAction" value="${E(p.basic_fix_action)}"></label>`
+      +`<label>Ngày hoạt náo<input data-f="eventDate" placeholder="dd/mm/yyyy" value="${show(p.event_date)}"></label>`
+      +`<label>Target DT<input data-f="target" value="${p.event_target_revenue??''}"></label></div></div>`;
+  }).join('')||'<p class="muted">QLKV chưa có CH.</p>';
+}
+$('findManager').onclick=loadManager;
+$('managerCode').onkeydown=e=>{if(e.key==='Enter')loadManager()};
+
+// Ràng buộc phụ thuộc (baseline): Kiêm nhiệm -> mã CH kiêm nhiệm; Không -> kế hoạch lấp đầy;
+// BASIC Cần fix -> ngày fix + hành động; có ngày hoạt náo -> target > 0
+function validatePlans(){
+  const errs=[];
+  document.querySelectorAll('[data-plan]').forEach(el=>{
+    const f=k=>el.querySelector('[data-f="'+k+'"]'),v=k=>f(k).value.trim(),code=el.dataset.plan;
+    el.querySelectorAll('.invalid').forEach(x=>x.classList.remove('invalid'));
+    const bad=(k,msg)=>{f(k).classList.add('invalid');errs.push(code+': '+msg)};
+    if(v('chtStatus')==='Kiêm nhiệm'&&!v('acting'))bad('acting','Kiêm nhiệm cần nhập mã CH kiêm nhiệm');
+    if(v('chtStatus')==='Không'&&!v('fill'))bad('fill','Không có CHT cần nhập kế hoạch lấp đầy');
+    if(v('basicStatus')==='Cần fix lại'){
+      if(!date(v('fixDate')))bad('fixDate','BASIC cần fix lại phải có ngày fix hợp lệ (dd/mm/yyyy)');
+      if(!v('fixAction'))bad('fixAction','BASIC cần fix lại phải có hành động fix');
+    }else if(v('fixDate')&&!date(v('fixDate')))bad('fixDate','Ngày fix không hợp lệ (dd/mm/yyyy)');
+    if(v('eventDate')){
+      if(!date(v('eventDate')))bad('eventDate','Ngày hoạt náo không hợp lệ (dd/mm/yyyy)');
+      if(!(num(v('target'))>0))bad('target','Có ngày hoạt náo thì Target DT phải lớn hơn 0');
+    }
+  });
+  return errs;
+}
+for(const [id,submitted] of [['managerDraft',false],['managerSubmit',true]])$(id).onclick=async()=>{
+  if(!currentManager)return feedback('managerFeedback','Chưa chọn QLKV',true);
+  if(!ready)await connect();
+  if(!ready)return feedback('managerFeedback','Mất kết nối D1: '+lastErr,true);
+  if(submitted){
+    const errs=validatePlans();
+    if(errs.length)return feedback('managerFeedback','Chưa thể nộp: '+errs.join(' | '),true);
+  }
+  const shifts=[...document.querySelectorAll('[data-shift]')].map(x=>x.value.trim()),plans={};
+  for(const el of document.querySelectorAll('[data-plan]')){
+    const p={};
+    el.querySelectorAll('[data-f]').forEach(x=>p[x.dataset.f]=x.value.trim());
+    p.fixDate=date(p.fixDate);p.eventDate=date(p.eventDate);p.target=p.target?num(p.target):null;
+    plans[el.dataset.plan]=p;
+  }
+  $(id).disabled=true;
+  try{
+    await api('/api/manager-weekly','POST',{employeeId:currentManager,submitted,data:{so:num($('so').value),retail:num($('retail').value),gapAction:$('gapAction').value,shifts,plans}});
+    await sync(report());
+    feedback('managerFeedback',submitted?'Đã nộp kế hoạch lên D1':'Đã lưu nháp kế hoạch');
+  }catch(e){feedback('managerFeedback',e.message,true)}
+  finally{$(id).disabled=false}
+};
+
+/* ---------- 04 · Cấu hình ---------- */
+function renderImport(){
+  $('importPeriod').textContent=`Tuần nạp: ${show(entry())} – ${show(add(entry(),6))} → W LY cho ${show(entryPlan())} – ${show(add(entryPlan(),6))}`;
+  const d=cur?.deadlines?.[0]?.deadline_at,local=d?new Date(Date.parse(d)+7*3600000).toISOString().slice(0,16):add(entry(),6)+'T12:00';
+  $('deadlineDate').value=show(local.slice(0,10));
+  $('deadlineTime').value=local.slice(11,16);
+  $('deadlineStatus').textContent='Hạn hiện tại: '+show(local.slice(0,10))+' '+local.slice(11,16);
+  $('sheetSummary').textContent=`D1: ${stores().length} CH · ${managers().length} QLKV · ${cur?.competitors?.length||0} đối thủ`;
+}
+const readSheet=(wb,n)=>{
+  const name=wb.SheetNames.find(x=>norm(x)===norm(n));
+  if(!name)throw Error('Thiếu sheet '+n);
+  return XLSX.utils.sheet_to_json(wb.Sheets[name],{defval:'',raw:false,dateNF:'yyyy-mm-dd'});
+};
+$('importBtn').onclick=async()=>{
+  const file=$('masterFile').files[0];
+  if(!file)return feedback('importFeedback','Chưa chọn file Excel',true);
+  if(typeof XLSX==='undefined'||!XLSX.read)return feedback('importFeedback','Chưa tải được thư viện XLSX',true);
+  $('importBtn').disabled=true;
+  feedback('importFeedback','Đang kiểm tra và ghi dữ liệu...');
+  try{
+    const wb=XLSX.read(await file.arrayBuffer(),{type:'array',cellDates:true}),ch=readSheet(wb,'CH'),ql=readSheet(wb,'QLKV'),cp=readSheet(wb,'DoiThu'),mode=$('importMode').value;
+    const mgrs=ql.map(r=>({employee_id:String(get(r,['MNV QLKV','MNV'])),full_name:get(r,['Tên QLKV']),gdv_name:get(r,['GĐV'])}));
+    const strs=ch.map(r=>({store_code:String(get(r,['Mã CH'])),store_name:get(r,['Tên CH']),manager_employee_id:String(get(r,['MNV QLKV'])),manager_name:get(r,['Tên QLKV']),gdv_name:get(r,['GĐV']),staffing_forecast:get(r,['Định biên dự phóng'])||null,average_daily_revenue_previous_month:get(r,['DT TBN tháng trước'])||null,khtt_group_url:get(r,['Link Group KHTT']),google_maps_url:get(r,['Link Google Maps']),khtt_members_initial:get(r,['SL KHTT'])||null,google_reviews_initial:get(r,['Lượt đánh giá'])||null}));
+    const competitors=cp.map((r,i)=>({store_code:String(get(r,['Mã CH'])),source_id:i,rowIndex:i+2,type:get(r,['Loại đối thủ']),name:get(r,['Tên đối thủ']),coord:get(r,['Tọa độ']),map:get(r,['Link Google Maps']),date:date(get(r,['Thời gian xuất hiện','Ngày xuất hiện'])),distance:get(r,['Khoảng cách (m)']),status:get(r,['Tình trạng'])||'Đang hoạt động'}));
+    const weeklyLy=ql.map(r=>({employee_id:String(get(r,['MNV QLKV','MNV'])),w_ly_revenue:num(get(r,['Doanh thu W LY']))}));
+    if(mode==='weekly'&&competitors.length&&!cur?.competitors?.length)throw Error('D1 chưa có đối thủ. Chọn Sửa master hoặc Khởi tạo lần đầu để nạp sheet DoiThu.');
+    const v=await api('/api/admin/import','POST',{mode,reportWeek:entry(),fileName:file.name,managers:mgrs,stores:strs,competitors:mode==='weekly'?[]:competitors,weeklyLy},true);
+    await sync(entry());
+    feedback('importFeedback',`Đã ghi D1: ${v.stores} CH · ${v.managers} QLKV · ${v.competitors} đối thủ · ${v.weeklyLy} W LY (tuần ${show(v.planWeek)}).`);
+  }catch(e){
+    feedback('importFeedback','Import thất bại: '+e.message,true);
+    if(e.details?.length){
+      const d=document.createElement('div');d.className='scroll';
+      d.innerHTML='<table><tr><th>Dòng</th><th>Mã CH</th><th>Lỗi</th></tr>'+e.details.map(x=>`<tr><td>${E(x.row)}</td><td>${E(x.storeCode)}</td><td>${E(x.reason)}</td></tr>`).join('')+'</table>';
+      $('importFeedback').append(d);
+    }
+  }finally{$('importBtn').disabled=false}
+};
+$('saveDeadline').onclick=async()=>{
+  const d=date($('deadlineDate').value),t=$('deadlineTime').value;
+  if(!d||!t)return feedback('deadlineFeedback','Ngày giờ không hợp lệ',true);
+  try{
+    const at=new Date(d+'T'+t+':00+07:00').toISOString().replace(/\.\d{3}Z$/,'Z');
+    await api('/api/admin/deadline','POST',{reportWeek:entry(),deadlineAt:at},true);
+    await sync(report());renderImport();
+    feedback('deadlineFeedback','Đã lưu deadline '+show(d)+' '+t);
+  }catch(e){feedback('deadlineFeedback',e.message,true)}
+};
+
+/* ---------- Xuất Excel (XLSX) ---------- */
+function exportBook(sheets,file){
+  if(typeof XLSX==='undefined'||!XLSX.utils)throw new Error('Chưa tải được thư viện XLSX');
+  const wb=XLSX.utils.book_new();
+  for(const [name,rows] of sheets)XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows.length?rows:[{ThongBao:'Chưa có dữ liệu'}]),name);
+  XLSX.writeFile(wb,file);
+}
+function doExport(fn,okMsg){
+  const onImport=!$('import').hidden;
+  const out=(m,b)=>onImport?feedback('exportFeedback',m,b):topNotice(m,b);
+  if(!cur&&!data)return out('Chưa có dữ liệu từ D1 để xuất',true);
+  try{fn();out(okMsg)}catch(e){out(e.message,true)}
+}
+function exportReport(){
+  doExport(()=>exportBook([['TongHop_CH',data.stores],['KeHoach_QLKV',cur.managerWeekly],['KeHoach_CH',cur.storePlans],['DoiThu',cur.competitors]],'PORTAL01_'+report()+'.xlsx'),'Đã xuất báo cáo XLSX');
+}
+$('export').onclick=exportReport;
+$('exportReport').onclick=exportReport;
+// Master tải về dùng đúng tên cột của import để có thể sửa rồi nạp lại ở chế độ "Sửa master"
+$('downloadMaster').onclick=()=>doExport(()=>{
+  const lyMap=new Map((cur.ly||[]).map(r=>[r.employee_id,r.w_ly_revenue]));
+  exportBook([
+    ['CH',cur.stores.map(s=>({'Mã CH':s.store_code,'Tên CH':s.store_name,'MNV QLKV':s.manager_employee_id,'Tên QLKV':s.manager_name,'GĐV':s.gdv_name,'Định biên dự phóng':s.staffing_forecast,'DT TBN tháng trước':s.average_daily_revenue_previous_month,'Link Group KHTT':s.khtt_group_url,'Link Google Maps':s.google_maps_url,'SL KHTT':s.khtt_members_initial,'Lượt đánh giá':s.google_reviews_initial}))],
+    ['QLKV',cur.managers.map(m=>({'MNV QLKV':m.employee_id,'Tên QLKV':m.full_name,'GĐV':m.gdv_name,'Doanh thu W LY':lyMap.get(m.employee_id)??''}))],
+    ['DoiThu',cur.competitors.map(c=>({'Mã CH':c.store_code,'Loại đối thủ':c.competitor_type,'Tên đối thủ':c.competitor_name,'Tọa độ':c.coordinates,'Link Google Maps':c.google_maps_url,'Thời gian xuất hiện':c.appeared_on,'Khoảng cách (m)':c.distance_m,'Tình trạng':c.status}))]
+  ],'PORTAL01_Master_D1.xlsx');
+},'Đã tải master XLSX');
+
+options();
+connect();
+})();
+</script>
+</body>
+</html>
