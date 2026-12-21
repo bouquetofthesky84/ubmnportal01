@@ -149,7 +149,13 @@ dialog>*+*{margin-top:var(--sp-3)}
 
 /* v2.9.1 targeted layout refinements */
 :root{--navy:#10243F;--navy-hover:#193657}aside{background:var(--navy);border-right-color:#243C59}aside .brand-name,aside .brand-name small,aside .group,aside nav button,aside nav a,aside footer{color:#fff}aside nav button.active{background:var(--navy-hover);color:#fff;border-left:3px solid #F4B740}aside nav button:hover,aside nav a:hover{background:var(--navy-hover)}.top{background:var(--navy);border-bottom-color:#243C59}.top .header-title b{color:#fff}.top .chip[data-state=wait]{color:#fff;background:#193657;border-color:#405878}.top .btn:not(.primary){background:#193657;color:#fff}.top .btn.primary{background:#D8292F;color:#fff}
-.header-title{display:flex;align-items:center;gap:var(--sp-2)}.header-title b{font-size:18px;color:var(--red-deep)}.band-field{align-self:end;min-height:calc(var(--ctl-h) + 24px)}.band-field input{height:var(--ctl-h)}.schedule-title{margin-top:var(--sp-5)!important;padding-top:var(--sp-2)}.panel .fixed-chart{flex:none;max-height:190px;overflow:hidden}.panel #comms{min-height:0;overflow-y:auto;flex:1;scrollbar-width:thin}.panel #comms .item{padding:8px 0}@media(max-width:750px){.header-title b{font-size:16px}.band-field{min-height:0}.panel .fixed-chart{max-height:180px}}
+.header-title{display:flex;align-items:center;gap:var(--sp-2)}.header-title b{font-size:18px;color:var(--red-deep)}.schedule-title{margin-top:var(--sp-5)!important;padding-top:var(--sp-2)}.panel .fixed-chart{flex:none;max-height:190px;overflow:hidden}.panel #comms{min-height:0;overflow-y:auto;flex:1;scrollbar-width:thin}.panel #comms .item{padding:8px 0}@media(max-width:750px){.header-title b{font-size:16px}.band-field{min-height:0}.panel .fixed-chart{max-height:180px}}
+
+/* Fix: căn thẳng ô Nhóm KHTT với các ô cùng hàng */
+#storeForm .grid{align-items:stretch}
+#storeForm .grid>label{display:grid;grid-template-rows:minmax(18px,auto) var(--ctl-h);align-content:end;gap:var(--sp-1);min-width:0}
+#storeForm .grid>label>input,#storeForm .grid>label>select{height:var(--ctl-h);width:100%;min-width:0;margin:0}
+#storeForm .band-field{align-self:auto;min-height:0}
 </style>
 </head>
 <body>
