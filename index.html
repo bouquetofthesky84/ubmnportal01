@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D8292F'/%3E%3Cpath d='M27 14h10v13h13v10H37v13H27V37H14V27h13z' fill='white'/%3E%3C/svg%3E">
 <link rel="alternate icon" href="favicon.ico">
-<title>WCM MNM URBAN MN | PORTAL 01 v2.9</title>
+<title>WCM MNM URBAN MN | PORTAL 01 v2.9.1</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <style>
 /* ===== Design tokens: mọi kích thước, khoảng cách, màu đều lấy từ đây ===== */
@@ -72,8 +72,8 @@ input[type=file]{padding:9px var(--sp-2)}
 .btn.sm{height:32px;padding:0 var(--sp-2);font-size:12px}
 .btn:disabled{opacity:.55;cursor:wait}
 .chip{display:inline-flex;align-items:center;height:var(--ctl-h);padding:0 var(--sp-3);border-radius:var(--radius-sm);border:1px solid var(--line-2);background:var(--white);font:inherit;font-weight:700;font-size:13px;color:var(--muted);cursor:default}
-.chip[data-state=ok]{color:var(--ok);border-color:var(--ok-line);background:var(--ok-bg)}
-.chip[data-state=bad]{color:var(--bad);border-color:var(--bad-line);background:var(--bad-bg);cursor:pointer}
+.chip[data-state=ok]{color:white;border-color:var(--ok);background:var(--ok)}
+.chip[data-state=bad]{color:white;border-color:var(--bad-line);background:var(--bad-line);cursor:pointer}
 .required:after{content:' *';color:var(--red)}
 .invalid{border:2px solid var(--red)!important}
 .muted{color:var(--muted);font-size:12px;line-height:1.6}
@@ -146,6 +146,10 @@ dialog>*+*{margin-top:var(--sp-3)}
   .seven{overflow-x:auto;grid-template-columns:repeat(7,minmax(85px,1fr))}
   .bar-row{grid-template-columns:56px minmax(0,1fr) 84px}
 }
+
+/* v2.9.1 targeted layout refinements */
+:root{--navy:#10243F;--navy-hover:#193657}aside{background:var(--navy);border-right-color:#243C59}aside .brand-name,aside .brand-name small,aside .group,aside nav button,aside nav a,aside footer{color:#fff}aside nav button.active{background:var(--navy-hover);color:#fff;border-left:3px solid #F4B740}aside nav button:hover,aside nav a:hover{background:var(--navy-hover)}.top{background:var(--navy);border-bottom-color:#243C59}.top .header-title b{color:#fff}.top .chip[data-state=wait]{color:#fff;background:#193657;border-color:#405878}.top .btn:not(.primary){background:#193657;color:#fff}.top .btn.primary{background:#D8292F;color:#fff}
+.header-title{display:flex;align-items:center;gap:var(--sp-2)}.header-title b{font-size:18px;color:var(--red-deep)}.band-field{align-self:end;min-height:calc(var(--ctl-h) + 24px)}.band-field input{height:var(--ctl-h)}.schedule-title{margin-top:var(--sp-5)!important;padding-top:var(--sp-2)}.panel .fixed-chart{flex:none;max-height:190px;overflow:hidden}.panel #comms{min-height:0;overflow-y:auto;flex:1;scrollbar-width:thin}.panel #comms .item{padding:8px 0}@media(max-width:750px){.header-title b{font-size:16px}.band-field{min-height:0}.panel .fixed-chart{max-height:180px}}
 </style>
 </head>
 <body>
@@ -170,12 +174,12 @@ dialog>*+*{margin-top:var(--sp-3)}
     <div class="group">CHỨC NĂNG KHÁC</div>
     <a href="https://ubmntatnien26.vynn-work.workers.dev" target="_blank" rel="noopener noreferrer">✦ YEP 2026 ↗</a>
   </nav>
-  <footer>Ngọc Vỹ - Team HTTM Urban MN<br>Project: PORTAL 01 • <b class="version">v2.9</b></footer>
+  <footer>Ngọc Vỹ - Team HTTM Urban MN<br>Project: PORTAL 01 • <b class="version">v2.9.1</b></footer>
 </aside>
 
 <main>
   <div class="top">
-    <b id="title">Dashboard</b>
+    <div class="header-title"><b id="title">Dashboard</b></div>
     <div class="row">
       <select id="week"></select>
       <button id="online" class="chip" data-state="wait" type="button">● Đang kết nối...</button>
@@ -205,12 +209,13 @@ dialog>*+*{margin-top:var(--sp-3)}
       <div class="twocol">
         <div class="card panel"><h2>Doanh thu theo GĐV · W LY / Dự kiến</h2><div class="scroll" id="revenueChart"></div></div>
         <div class="card panel"><h2>Hành động đóng GAP</h2><div class="scroll" id="gapList"></div></div>
-        <div class="card panel"><h2>Chênh lệch FTE so với định biên HRBP</h2><div class="scroll" id="fteChart"></div></div>
-        <div class="card panel"><h2>Khoảng trống CHT</h2><div class="scroll" id="chtList"></div></div>
+        
         <div class="card panel"><h2>Ma trận BASIC</h2><div id="basicSummary" class="mini"></div><p class="muted">CH cần fix</p><div class="scroll" id="basicFixList"></div></div>
         <div class="card panel"><h2>Lịch hoạt náo T2–CN</h2><div class="cal" id="eventCalendar"></div><p class="muted">Danh sách chi tiết</p><div class="scroll" id="eventList"></div></div>
-        <div class="card panel"><h2>KHTT &amp; Google Maps</h2><div class="scroll" id="comms"></div></div>
+        <div class="card panel"><h2>KHTT &amp; Google Maps</h2><div id="commsChart" class="fixed-chart"></div><p class="muted">CH chưa có nhóm KHTT hoặc link Google Maps</p><div class="scroll" id="comms"></div></div>
         <div class="card panel"><h2>Đối thủ dưới 500m</h2><div class="scroll" id="competition"></div></div>
+        <div class="card panel"><h2>Chênh lệch Nhân sự so với định biên HRBP</h2><div class="scroll" id="fteChart"></div></div>
+        <div class="card panel"><h2>Khoảng trống CHT</h2><div class="scroll" id="chtList"></div></div>
       </div>
       <div class="card">
         <div class="row between"><h2>Danh sách CH</h2><input id="filter" placeholder="Tìm mã CH, tên CH, QLKV" style="max-width:310px"></div>
@@ -232,7 +237,7 @@ dialog>*+*{margin-top:var(--sp-3)}
           <div class="grid">
             <label class="required">Link group KHTT<input id="group" data-required></label>
             <label class="required">Thành viên KHTT<input id="members" type="number" min="0" data-required></label>
-            <label>Nhóm<input id="band" readonly></label>
+            <label class="band-field">Nhóm<input id="band" readonly></label>
             <label class="required">Google Maps<input id="maps" data-required></label>
             <label class="required">Lượt đánh giá<input id="reviews" type="number" min="0" data-required></label>
           </div>
@@ -286,11 +291,11 @@ dialog>*+*{margin-top:var(--sp-3)}
           <p id="planLabel" class="notice"></p>
           <div class="grid">
             <label>Doanh thu W LY<input id="ly" readonly></label>
-            <label>SO/SLL dự kiến<input id="so" inputmode="numeric" class="money"></label>
-            <label>Bán lẻ dự kiến<input id="retail" inputmode="numeric" class="money"></label>
+            <label>Tổng Giá trị đóng GAP (bao gồm SO/SLL/Retail trong HĐ đóng GAP)<input id="so" inputmode="numeric" class="money"></label>
+            <label>Tổng Giá trị bán lẻ dự kiến (=Tổng DT dự kiến – Tổng DT đóng GAP)<input id="retail" inputmode="numeric" class="money"></label>
           </div>
-          <label>Hành động đóng GAP<textarea id="gapAction"></textarea></label>
-          <h3>Lịch làm việc T2–CN</h3>
+          <label>Chi tiết Hành động đóng GAP<textarea id="gapAction"></textarea></label>
+          <h3 class="schedule-title">Lịch làm việc T2–CN</h3>
           <div id="shifts" class="seven"></div>
         </div>
         <div class="card"><h2>II. Kế hoạch CH</h2><div id="plans"></div></div>
@@ -415,7 +420,8 @@ $('adminKey').onkeydown=e=>{if(e.key==='Enter')$('adminConfirm').click()};
 /* ---------- Kết nối & đồng bộ ---------- */
 function options(){
   const select=$('week'),selected=select.value,e0=entry(),dates=[];
-  for(let i=-5;i<=0;i++)dates.push(add(e0,7*i));
+  for(let i=-5;i<=0;i++){const d=add(e0,7*i);if(d>='2026-12-21')dates.push(d)}
+  if(!dates.length)dates.push('2026-12-21');
   if(nextReady)dates.push(add(e0,7));
   select.innerHTML=dates.map(d=>`<option value="${d}">${show(d)} – ${show(add(d,6))}</option>`).join('');
   select.value=dates.includes(selected)?selected:e0;
@@ -474,7 +480,7 @@ function draw(){
   const isSub=s=>swD(s.store_code).status==='submitted';
   const ss=S.filter(s=>(!gdv||s.gdv_name===gdv)&&(!ql||managerFor(s)===ql)&&(!status||(status==='submitted'?isSub(s):!isSub(s))));
   const mm=managers().filter(m=>ss.some(s=>managerFor(s)===m.employee_id));
-  $('weekInfo').textContent=`CH: ${show(report())} – ${show(add(report(),6))} · Kế hoạch QLKV (tuần hiện tại + 7 ngày, không phụ thuộc bộ lọc tuần): ${show(plan())} – ${show(add(plan(),6))}`;
+  $('weekInfo').textContent=`CH: ${show(report())} – ${show(add(report(),6))} · Kế hoạch QLKV (tuần hiện tại + 7 ngày, không phụ thuộc bộ lọc tuần): ${show(add(report(),7))} – ${show(add(report(),13))}`;
 
   // Đối thủ dưới 500m: chỉ tính CH đang hoạt động, khoảng cách < 500m (baseline)
   const competitors=ss.flatMap(s=>compOf(s.store_code)).filter(c=>c.status!=='Đóng cửa'&&num(c.distance_m)<500);
@@ -485,8 +491,8 @@ function draw(){
   const groups=new Map();
   for(const m of mm){
     const g=m.gdv_name||'Khác',v=groups.get(g)||{ly:0,fc:0};
-    v.ly+=num(cur.ly?.find(x=>x.employee_id===m.employee_id)?.w_ly_revenue);
-    const p=mwC(m.employee_id);v.fc+=num(p.so_sll_forecast)+num(p.retail_forecast);
+    v.ly+=num(data.ly?.find(x=>x.employee_id===m.employee_id)?.w_ly_revenue);
+    const p=mwOf(data,m.employee_id);v.fc+=num(p.so_sll_forecast)+num(p.retail_forecast);
     groups.set(g,v);
   }
   const max=Math.max(1,...[...groups.values()].flatMap(x=>[x.ly,x.fc]));
@@ -498,7 +504,7 @@ function draw(){
       +`<div class="bar-row"><span>Dự kiến</span><div class="bar"><div class="fill" style="width:${100*v.fc/max}%"></div></div><b>${fmt(v.fc)}</b></div></div>`;
   }).join('')||empty();
 
-  $('gapList').innerHTML=mm.map(m=>`<div class="item"><b>${E(m.full_name)}</b><p>${E(mwC(m.employee_id).gap_action||'Chưa cập nhật')}</p></div>`).join('')||empty();
+  $('gapList').innerHTML=mm.map(m=>`<div class="item"><b>${E(m.full_name)}</b><p>${E(mwOf(data,m.employee_id).gap_action||'Chưa cập nhật')}</p></div>`).join('')||empty();
 
   // FTE = CHT + CHP/CHP TS + NVBH C1/C2 + 0.5*NVBH C3, so với định biên dự phóng HRBP (baseline)
   const fteRows=ss.map(s=>{
@@ -520,28 +526,31 @@ function draw(){
       }).join('')
     :empty('Chưa có CH nào cập nhật nhân sự kèm định biên HRBP');
 
-  $('chtList').innerHTML=ss.filter(s=>spC(s.store_code).cht_status&&spC(s.store_code).cht_status!=='Có').map(s=>{
-    const p=spC(s.store_code);
+  $('chtList').innerHTML=ss.filter(s=>spOf(data,s.store_code).cht_status&&spOf(data,s.store_code).cht_status!=='Có').map(s=>{
+    const p=spOf(data,s.store_code);
     return `<div class="item"><div class="item-h"><b>${E(s.store_code)}</b><span>${E(p.cht_status)}</span></div>`
       +(p.acting_store_code?`<p class="muted">Kiêm nhiệm CH: ${E(p.acting_store_code)}</p>`:'')
       +(p.cht_fill_plan?`<p class="muted">Kế hoạch lấp đầy: ${E(p.cht_fill_plan)}</p>`:'')+`</div>`;
   }).join('')||empty('Không có CH thiếu CHT');
 
-  $('basicSummary').innerHTML=['Top','Middle','Flop'].map(g=>`<div class="kpi">${g}<strong>${ss.filter(s=>spC(s.store_code).basic_group===g).length}</strong></div>`).join('');
-  $('basicFixList').innerHTML=ss.filter(s=>spC(s.store_code).basic_status==='Cần fix lại').map(s=>{
-    const p=spC(s.store_code);
+  $('basicSummary').innerHTML=['Top','Middle','Flop'].map(g=>`<div class="kpi">${g}<strong>${ss.filter(s=>spOf(data,s.store_code).basic_group===g).length}</strong></div>`).join('');
+  $('basicFixList').innerHTML=ss.filter(s=>spOf(data,s.store_code).basic_status==='Cần fix lại').map(s=>{
+    const p=spOf(data,s.store_code);
     return `<div class="item"><div class="item-h"><b>${E(s.store_code)}</b><span>${show(p.basic_fix_date)}</span></div><p>${E(p.basic_fix_action)}</p></div>`;
   }).join('')||empty('Không có CH cần fix');
 
-  const days=Array.from({length:7},(_,i)=>add(plan(),i));
-  $('eventCalendar').innerHTML=days.map((d,i)=>`<div>${['T2','T3','T4','T5','T6','T7','CN'][i]}<br>${show(d).slice(0,5)}<strong>${ss.filter(s=>spC(s.store_code).event_date===d).length}</strong></div>`).join('');
-  $('eventList').innerHTML=ss.filter(s=>days.includes(spC(s.store_code).event_date)).map(s=>{
-    const p=spC(s.store_code);
+  const days=Array.from({length:7},(_,i)=>add(add(report(),7),i));
+  $('eventCalendar').innerHTML=days.map((d,i)=>`<div>${['T2','T3','T4','T5','T6','T7','CN'][i]}<br>${show(d).slice(0,5)}<strong>${ss.filter(s=>spOf(data,s.store_code).event_date===d).length}</strong></div>`).join('');
+  $('eventList').innerHTML=ss.filter(s=>days.includes(spOf(data,s.store_code).event_date)).map(s=>{
+    const p=spOf(data,s.store_code);
     return `<div class="item"><div class="item-h"><b>${E(s.store_code)} · ${show(p.event_date)}</b><span>${fmt(p.event_target_revenue)} VNĐ</span></div></div>`;
   }).join('')||empty('Không có CH đăng ký hoạt náo');
 
-  $('comms').innerHTML=bar('KHTT có >=100 thành viên',ss.filter(s=>num(swD(s.store_code).khtt_members??s.khtt_members_initial)>=100).length,ss.length)
-    +bar('Maps >=50 đánh giá',ss.filter(s=>num(swD(s.store_code).google_reviews??s.google_reviews_initial)>=50).length,ss.length);
+  const khttCount=s=>num(swD(s.store_code).khtt_members??s.khtt_members_initial);
+  const groupsK=[['<100 KH',s=>khttCount(s)<100],['100–200 KH',s=>khttCount(s)>=100&&khttCount(s)<=200],['>200 KH',s=>khttCount(s)>200]];
+  $('commsChart').innerHTML='<p class="subhead">PHÂN NHÓM THÀNH VIÊN KHTT</p>'+groupsK.map(([label,fn])=>bar(label,ss.filter(fn).length,ss.length)).join('');
+  const missing=ss.filter(s=>!String(swD(s.store_code).khtt_group_url??s.khtt_group_url??'').trim()||!String(swD(s.store_code).google_maps_url??s.google_maps_url??'').trim());
+  $('comms').innerHTML=missing.length?missing.map(s=>{const a=!String(swD(s.store_code).khtt_group_url??s.khtt_group_url??'').trim(),b=!String(swD(s.store_code).google_maps_url??s.google_maps_url??'').trim();return '<div class="item"><b>'+E(s.store_code)+'</b> · '+E(s.store_name)+'<p class="muted">'+(a?'Thiếu link KHTT':'')+(a&&b?' · ':'')+(b?'Thiếu Google Maps':'')+'</p></div>'}).join(''):empty('Không có CH thiếu link KHTT hoặc Google Maps');
 
   // Đối thủ: nhóm khoảng cách theo baseline (<100m, 100–<300m, 300–<500m), sau đó theo loại
   const band=[['<100m',c=>num(c.distance_m)<100],['100–<300m',c=>num(c.distance_m)>=100&&num(c.distance_m)<300],['300–<500m',c=>num(c.distance_m)>=300&&num(c.distance_m)<500]];
@@ -552,7 +561,7 @@ function draw(){
 
   const q=$('filter').value.toLowerCase();
   $('overview').innerHTML=ss.filter(s=>(s.store_code+' '+s.store_name+' '+s.manager_name).toLowerCase().includes(q)).map(s=>{
-    const x=swD(s.store_code),p=spC(s.store_code);
+    const x=swD(s.store_code),p=spOf(data,s.store_code);
     return `<tr><td>${E(s.store_code)}</td><td>${E(s.store_name)}</td><td>${E(s.manager_name)}</td><td>${E(x.khtt_members??'—')}</td><td>${E(x.fte_actual??'—')}</td><td>${E(p.cht_status||'—')}</td><td>${E(p.basic_group||'—')}</td><td>${isSub(s)?'Đã nộp':'Chưa nộp'}</td></tr>`;
   }).join('')||'<tr><td colspan="8">Chưa có dữ liệu.</td></tr>';
 }
